@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0077B6"/>
+    </marker>
+  </defs>
+  <rect width="960" height="420" fill="#FFFFFF"/>
+
+  <!-- Patient -->
+  <rect x="24" y="40" width="170" height="70" rx="10" fill="#F4F8FC" stroke="#CBD5E1"/>
+  <text x="109" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Patient</text>
+  <text x="109" y="92" text-anchor="middle" font-size="12" fill="#475569">grants or revokes consent</text>
+
+  <!-- Apps -->
+  <rect x="24" y="260" width="170" height="70" rx="10" fill="#F4F8FC" stroke="#CBD5E1"/>
+  <text x="109" y="290" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Apps and agents</text>
+  <text x="109" y="312" text-anchor="middle" font-size="12" fill="#475569">read FHIR data</text>
+
+  <!-- Gateway -->
+  <rect x="236" y="250" width="170" height="90" rx="10" fill="#F4F8FC" stroke="#CBD5E1"/>
+  <text x="321" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">API gateway</text>
+  <text x="321" y="302" text-anchor="middle" font-size="12" fill="#475569">validates the SMART on</text>
+  <text x="321" y="318" text-anchor="middle" font-size="12" fill="#475569">FHIR token, sets the app</text>
+  <text x="321" y="334" text-anchor="middle" font-size="12" fill="#475569">and patient in context</text>
+
+  <!-- Consent service -->
+  <rect x="448" y="24" width="250" height="340" rx="14" fill="#0F172A"/>
+  <text x="573" y="54" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Consent service</text>
+  <text x="573" y="74" text-anchor="middle" font-size="12" fill="#5CD1FF">WSO2 Integrator (Ballerina)</text>
+  <rect x="468" y="92" width="210" height="96" rx="10" fill="#1B2A49" stroke="#5CD1FF" stroke-opacity="0.5"/>
+  <text x="573" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">FHIR Consent API</text>
+  <text x="573" y="142" text-anchor="middle" font-size="12" fill="#CBD5E1">/fhir/r4/Consent</text>
+  <text x="573" y="162" text-anchor="middle" font-size="12" fill="#CBD5E1">FHIR Consent ↔ IS consent</text>
+  <rect x="468" y="236" width="210" height="110" rx="10" fill="#1B2A49" stroke="#5CD1FF" stroke-opacity="0.5"/>
+  <text x="573" y="264" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Consent enforcement</text>
+  <text x="573" y="286" text-anchor="middle" font-size="12" fill="#CBD5E1">/fhir/r4/{type}</text>
+  <text x="573" y="306" text-anchor="middle" font-size="12" fill="#CBD5E1">checks consent, limits to</text>
+  <text x="573" y="322" text-anchor="middle" font-size="12" fill="#CBD5E1">the patient's compartment</text>
+
+  <!-- WSO2 Identity Server -->
+  <rect x="742" y="70" width="194" height="140" rx="10" fill="#F4F8FC" stroke="#0077B6" stroke-width="1.5"/>
+  <text x="839" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">WSO2 Identity Server</text>
+  <text x="839" y="116" text-anchor="middle" font-size="12" fill="#0077B6">Consent Management API</text>
+  <text x="839" y="136" text-anchor="middle" font-size="12" fill="#475569">elements = resource types</text>
+  <text x="839" y="154" text-anchor="middle" font-size="12" fill="#475569">purposes = purposes of use</text>
+  <text x="839" y="172" text-anchor="middle" font-size="12" fill="#475569">consents + validation</text>
+  <text x="839" y="190" text-anchor="middle" font-size="12" fill="#475569">subject = patient, service = app</text>
+
+  <!-- FHIR server -->
+  <rect x="742" y="262" width="194" height="80" rx="10" fill="#F4F8FC" stroke="#CBD5E1"/>
+  <text x="839" y="294" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">FHIR server</text>
+  <text x="839" y="316" text-anchor="middle" font-size="12" fill="#475569">clinical data</text>
+
+  <!-- arrows -->
+  <path d="M194,75 L466,128" stroke="#0077B6" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="300" y="92" font-size="12" fill="#0077B6">FHIR Consent</text>
+  <path d="M194,295 L234,295" stroke="#0077B6" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M406,295 L466,295" stroke="#0077B6" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M678,140 L740,140" stroke="#0077B6" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="684" y="132" font-size="11" fill="#0077B6">store</text>
+  <path d="M678,262 L740,190" stroke="#0077B6" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="694" y="236" font-size="11" fill="#0077B6">validate</text>
+  <path d="M678,302 L740,302" stroke="#0077B6" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="680" y="294" font-size="11" fill="#0077B6">if permitted</text>
+</svg>

@@ -23,7 +23,7 @@ cd miscellaneous/authz-fhirr4-service
 bal run
 ```
 
-Use it as a starting point and extend the policies to match your organization's rules, for example consent or care-team relationships. For the full security model, including SMART on FHIR scopes and consent management, see [SMART on FHIR](../secure-health-apis/guides/smart-on-fhir-overview.md) and [Consent management](../secure-health-apis/guides/consent-management.md).
+Use it as a starting point and extend the policies to match your organization's rules, for example consent or care-team relationships. For the full security model, including SMART on FHIR scopes and consent management, see [SMART on FHIR](../secure-health-apis/guides/smart-on-fhir-overview.md) and [Consent management](../consent-management/overview.md).
 
 ## Audit service
 
