@@ -19,7 +19,7 @@ Partner EHR / HIE  --C-CDA (XML)-->  Ingestion service  --FHIR R4-->  FHIR repos
 ## Prerequisites
 
 - [Ballerina](https://ballerina.io/downloads/) 2201.10.0 or later, or [WSO2 Integrator](https://wso2.com/integrator/)
-- A FHIR R4 server to store the resources. For local testing, you can use the [WSO2 Open Healthcare FHIR repository](../../get-started/open-healthcare-quickstart.md) or any public test server.
+- A FHIR R4 server to store the resources. For local testing, you can use the [Choreo Open Healthcare Accelerator FHIR repository](../../get-started/open-healthcare-quickstart.md) or any public test server.
 
 ## Step 1: Create the project
 

@@ -1,6 +1,6 @@
-# WSO2 Open Healthcare Documentation
+# Choreo Open Healthcare Accelerator Documentation
 
-This is the source documentation of WSO2 Open Healthcare. The site is built with [Docusaurus](https://docusaurus.io/), and its source lives in the `en` folder.
+This is the source documentation of Choreo Open Healthcare Accelerator. The site is built with [Docusaurus](https://docusaurus.io/), and its source lives in the `en` folder.
 
 ## Prerequisites
 

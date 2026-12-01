@@ -25,15 +25,15 @@ Imaging metadata is often locked inside PACS and modality systems while the rest
 - Feed imaging metadata into analytics, quality, and prior authorization workflows.
 - Check incoming objects for required tags before they reach downstream systems.
 
-## How WSO2 Open Healthcare supports DICOM
+## How Choreo Open Healthcare Accelerator supports DICOM
 
-WSO2 Open Healthcare provides native DICOM packages for Ballerina:
+Choreo Open Healthcare Accelerator provides native DICOM packages for Ballerina:
 
 - [`ballerinax/health.dicom`](https://central.ballerina.io/ballerinax/health.dicom/latest): DICOM data types (`Dataset`, `DataElement`, `Tag`, `Vr`), the full data dictionary as constants (for example `dicom:TAG_PATIENT_NAME`), typed accessors, value parsers for person names, dates, and times, plus validation and encoding.
 - [`ballerinax/health.dicom.dicomparser`](https://central.ballerina.io/ballerinax/health.dicom.dicomparser/latest): Parses DICOM files (Part 10) and encoded datasets. It supports implicit and explicit VR little endian and explicit VR big endian transfer syntaxes. You can skip pixel data when you need only the metadata.
 - [`ballerinax/health.dicom.dicomweb`](https://central.ballerina.io/ballerinax/health.dicom.dicomweb/latest) and [`ballerinax/health.dicom.dicomservice`](https://central.ballerina.io/ballerinax/health.dicom.dicomservice/latest): DICOMweb types and a custom service listener for building DICOMweb APIs. The listener validates request headers, processes standard query parameters such as `includefield`, `limit`, and `offset`, and gives each resource function a `DicomContext`.
 
-Follow the guides below to learn how to work with DICOM in WSO2 Open Healthcare:
+Follow the guides below to learn how to work with DICOM in Choreo Open Healthcare Accelerator:
 
 - [Parsing DICOM files](./parsing-dicom-files.md)
 - [Publishing DICOM studies as FHIR ImagingStudy resources](./dicom-to-fhir-imagingstudy.md)

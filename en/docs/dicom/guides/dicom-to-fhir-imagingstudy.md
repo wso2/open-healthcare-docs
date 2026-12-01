@@ -19,7 +19,7 @@ Modality / PACS  --DICOM-->  Imaging service  --ImagingStudy-->  FHIR repository
 ## Prerequisites
 
 - [Ballerina](https://ballerina.io/downloads/) 2201.10.0 or later, or [WSO2 Integrator](https://wso2.com/integrator/)
-- A FHIR R4 server. For local testing, you can use the [WSO2 Open Healthcare FHIR repository](../../get-started/open-healthcare-quickstart.md).
+- A FHIR R4 server. For local testing, you can use the [Choreo Open Healthcare Accelerator FHIR repository](../../get-started/open-healthcare-quickstart.md).
 
 ## Step 1: Create the project
 

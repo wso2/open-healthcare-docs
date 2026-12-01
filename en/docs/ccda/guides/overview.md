@@ -25,9 +25,9 @@ Documents, sections, and entries are identified by `templateId` OIDs. The follow
 | Medications section (entries required) | `2.16.840.1.113883.10.20.22.2.1.1` |
 | Allergies section (entries required) | `2.16.840.1.113883.10.20.22.2.6.1` |
 
-## How WSO2 Open Healthcare supports C-CDA
+## How Choreo Open Healthcare Accelerator supports C-CDA
 
-Ballerina treats XML as a built-in data type, so you can work with C-CDA documents directly. On top of that, WSO2 Open Healthcare provides:
+Ballerina treats XML as a built-in data type, so you can work with C-CDA documents directly. On top of that, Choreo Open Healthcare Accelerator provides:
 
 - **Typed C-CDA models**: The [`ballerinax/health.ccda.r3`](https://central.ballerina.io/ballerinax/health.ccda.r3/latest) package provides Ballerina record types for C-CDA documents, sections, entries, and data types. Its `parse` function detects the document type (CCD, Discharge Summary, Referral Note, Progress Note, and more) and returns a typed record.
 - **C-CDA to FHIR transformation**: The [`ballerinax/health.fhir.r4utils.ccdatofhir`](https://central.ballerina.io/ballerinax/health.fhir.r4utils.ccdatofhir/latest) package maps a C-CDA document to a FHIR R4 Bundle of US Core resources. These include Patient, Practitioner, Encounter, Condition, AllergyIntolerance, MedicationRequest, Immunization, Procedure, DiagnosticReport, and DocumentReference.
@@ -35,7 +35,7 @@ Ballerina treats XML as a built-in data type, so you can work with C-CDA documen
 - **Customizable mappings**: Override the mapping of any entry type by passing your own mapper functions to the transformation.
 - **A pre-built transformation service**: The [C-CDA to FHIR service](https://github.com/wso2/open-healthcare-prebuilt-services/tree/main/transformation/ccda-to-fhirr4-service) that you can deploy as is.
 
-Follow the guides below to learn how to work with C-CDA documents in WSO2 Open Healthcare:
+Follow the guides below to learn how to work with C-CDA documents in Choreo Open Healthcare Accelerator:
 
 - [Reading C-CDA documents](./reading-ccda-documents.md)
 - [Ingesting C-CDA documents into a FHIR repository](./ingest-ccda-to-fhir.md)

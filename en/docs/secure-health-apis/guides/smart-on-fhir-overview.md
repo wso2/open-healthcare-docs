@@ -37,7 +37,7 @@ SMART on FHIR provides a framework for building secure and interoperable APIs in
 
 ## Architecture
 
-The following diagram shows the key components involved in a SMART on FHIR deployment using WSO2 Open Healthcare and how they interact during the authorization and API access flow.
+The following diagram shows the key components involved in a SMART on FHIR deployment using Choreo Open Healthcare Accelerator and how they interact during the authorization and API access flow.
 
 ![SMART on FHIR Architecture](../../assets/img/learn/smart-on-fhir/smart_on_fhir.svg)
 
@@ -73,7 +73,7 @@ Below are the key steps involved in launching a SMART app and gaining access to 
     Each API request includes the access token in the HTTP header (`Authorization: Bearer <ACCESS_TOKEN>`).
 
 :::tip SMART on FHIR Compliance
-WSO2 Open Healthcare is compliant with the **[SMART App Launch STU2.2](https://hl7.org/fhir/smart-app-launch/STU2.2/)** specification. You can download the full test report below.
+Choreo Open Healthcare Accelerator is compliant with the **[SMART App Launch STU2.2](https://hl7.org/fhir/smart-app-launch/STU2.2/)** specification. You can download the full test report below.
 
 <a href="pathname:///assets/specs/report/SMART App Launch STU2.2 Test SessionReport.pdf" download>Download SMART App Launch STU2 Test Report</a>
 :::

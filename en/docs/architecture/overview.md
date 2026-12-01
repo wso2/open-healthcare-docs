@@ -5,9 +5,9 @@ sidebar_position: 1
 
 # Architecture
 
-WSO2 Open Healthcare provides a unified interoperability architecture for healthcare organizations to securely exchange, transform, and govern clinical and administrative data across systems. It is built with [Ballerina](https://ballerina.io/) and designed to support providers, payers, health information exchanges, and digital health platforms.
+Choreo Open Healthcare Accelerator provides a unified interoperability architecture for healthcare organizations to securely exchange, transform, and govern clinical and administrative data across systems. It is built with [Ballerina](https://ballerina.io/) and designed to support providers, payers, health information exchanges, and digital health platforms.
 
-![Unified Interoperability Architecture](/assets/img/architecture/unified-interoperability-architecture.svg)
+![Healthcare interoperability reference architecture](/assets/img/architecture/healthcare-reference-architecture.svg)
 
 ## Overview
 
@@ -25,9 +25,9 @@ This tier includes the users and applications that interact with healthcare serv
 - **Providers**: Submit authorizations, process clinical interactions, and access patient and operational records.
 - **Payers**: Coordinate claims, network operations, and interoperability workflows with providers and partner systems.
 
-### 2. Core Healthcare Platform (WSO2 Open Healthcare)
+### 2. Core Healthcare Platform (Choreo Open Healthcare Accelerator)
 
-This central layer delivers security, data normalization, workflow automation, and API-first interoperability. In WSO2 Open Healthcare, these capabilities are achieved through WSO2 API platform, WSO2 Identity platform and WSO2 Integration platform along with pre-built healthcare accelerators, APIs, connectors, and templates.
+This central layer delivers security, data normalization, workflow automation, and API-first interoperability. In Choreo Open Healthcare Accelerator, these capabilities are achieved through WSO2 API platform, WSO2 Identity platform and WSO2 Integration platform along with pre-built healthcare accelerators, APIs, connectors, and templates.
 
 #### Security and Identity Management
 

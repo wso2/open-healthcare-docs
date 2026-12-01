@@ -88,7 +88,7 @@ Following configurations need to be added in a `Config.toml` or in the Choreo co
 | `format`                     | formats supported (`json`) <br/><br/> eg: `[json]`                                                 | 
 | `patchFormat`                | Patch formats supported <br/><br/> eg: `[application/json-patch+json]`                             | 
 | `implementationUrl`          | Base URL for the installation <br/><br/> eg: `https://choreoapis/dev/fhir_server/0.1.5`            |
-| `implementationDescription`  | Describes this specific instance <br/><br/> eg: `WSO2 Open Healthcare FHIR`                        |  
+| `implementationDescription`  | Describes this specific instance <br/><br/> eg: `Choreo Open Healthcare Accelerator FHIR`                        |  
 | `interaction`                | The operations that are supported <br/><br/> eg: `[search-system, history-system]`                 | 
 | `cors`                       | CORS Headers availability <br/><br/> eg: `true`                                                    |
 | `discoveryEndpoint`          | The discovery endpoint for the server <br/><br/> eg: `https://api.asgardeo.io/t/<organization_name>/oauth2/token/.well-known/openid-configuration` |
@@ -112,7 +112,7 @@ A sample `Config.toml` containing the above configurations is shown below.
     format = ["json"]
     patchFormat = ["application/json-patch+json"]
     implementationUrl = "<FHIR_BASE_URL>"
-    implementationDescription = "WSO2 Open Healthcare FHIR"
+    implementationDescription = "Choreo Open Healthcare Accelerator FHIR"
 
     ## server security related configurables
     [configRest]

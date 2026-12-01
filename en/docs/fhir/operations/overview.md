@@ -11,7 +11,7 @@ For generated standard operations and custom operations alike, developers must i
 
 ## Standard and Custom Operations
 
-WSO2 Open Healthcare supports standard FHIR-defined operations and organization-specific custom operations.
+Choreo Open Healthcare Accelerator supports standard FHIR-defined operations and organization-specific custom operations.
 
 ### Standard operations from IG definitions
 

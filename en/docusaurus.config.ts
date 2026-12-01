@@ -16,8 +16,8 @@ function staticAsset(path: string): string {
 }
 
 const config: Config = {
-  title: 'Healthcare Solution Documentation',
-  tagline: 'Documentation for WSO2 Open Healthcare Accelerator',
+  title: 'Choreo Open Healthcare Accelerator',
+  tagline: 'Documentation for Choreo Open Healthcare Accelerator',
   favicon: 'img/favicon.svg',
   url: 'https://healthcare.docs.wso2.com',
   baseUrl,
@@ -64,6 +64,10 @@ const config: Config = {
       } satisfies Preset.Options,
     ],
   ],
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'icon', href: staticAsset('img/favicon.ico'), sizes: '32x32'}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: staticAsset('img/apple-touch-icon.png')}},
+  ],
   stylesheets: [
     staticAsset('/assets/css/ohtheme.css'),
     staticAsset('/assets/css/blue-palette-alt1.css'),
@@ -86,9 +90,9 @@ const config: Config = {
       },
     },
     navbar: {
-      title: 'WSO2 Open Healthcare',
+      title: 'Choreo Open Healthcare Accelerator',
       logo: {
-        alt: 'WSO2 Open Healthcare Logo',
+        alt: 'Choreo Open Healthcare Accelerator Logo',
         src: 'img/logo.svg',
         srcDark: 'img/logo-dark.svg',
       },
@@ -132,7 +136,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} WSO2 LLC. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Choreo Labs LLC. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

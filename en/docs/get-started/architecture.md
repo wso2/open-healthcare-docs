@@ -1,20 +1,20 @@
 ---
 sidebar_position: 1
 title: "Accelerators"
-description: WSO2 Open Healthcare accelerators, architecture, and AI-enabled interoperability capabilities.
+description: Choreo Open Healthcare accelerators, architecture, and AI-enabled interoperability capabilities.
 ---
 
 # Accelerators
 
-WSO2 Open Healthcare is a unified, AI-driven platform that combines API Management, Integration, Identity and Access Management, Developer Platform, and Agent Management. It is delivered with healthcare-native accelerators for FHIR, HL7, X12, CCDA, SMART-on-FHIR, CDS Hooks, IHE profiles, and regulation use cases, and is designed for the agentic healthcare enterprise.
+Choreo Open Healthcare Accelerator is a unified, AI-driven platform that combines API Management, Integration, Identity and Access Management, Developer Platform, and Agent Management. It is delivered with healthcare-native accelerators for FHIR, HL7, X12, CCDA, SMART-on-FHIR, CDS Hooks, IHE profiles, and regulation use cases, and is designed for the agentic healthcare enterprise.
 
 The platform connects Patients, Practitioners, and Management through consumer apps such as contact centers, appointment booking platforms, patient portals, and population health analytics dashboards. It is built on Identity and Access Management, Integration, and API Management, with focused AI and digitalization tools that accelerate implementation with reliability.
 
-![WSO2 Open Healthcare Accelerators and Architecture](/assets/img/get-started/healthcare-accelerators-architecture.svg)
+![Choreo Open Healthcare Accelerators and Architecture](/assets/img/get-started/healthcare-accelerators-architecture.svg)
 
 ## Healthcare Accelerators and Standards
 
-WSO2 Open Healthcare provides out-of-the-box accelerators to speed up health IT development across major healthcare standards:
+Choreo Open Healthcare Accelerator provides out-of-the-box accelerators to speed up health IT development across major healthcare standards:
 
 - **HL7 v2.x** — Full parsing, validation, and transformation, with HL7 types as first-class language primitives in Ballerina.
 - **HL7 v3 / CCDA** — Pre-built, highly customizable CCDA-to-FHIR transformers.
@@ -28,7 +28,7 @@ WSO2 Open Healthcare provides out-of-the-box accelerators to speed up health IT 
 
 ## Source System Connectors and Integration
 
-WSO2 Open Healthcare connects to source systems that follow standard protocols and bridges to systems of record, including EMR/EHR platforms (such as Epic, Cerner, and Athena), X12 clearinghouses, FHIR servers, Laboratory Information Systems (LIS), Radiology Information Systems (RIS), billing systems, and cloud applications.
+Choreo Open Healthcare Accelerator connects to source systems that follow standard protocols and bridges to systems of record, including EMR/EHR platforms (such as Epic, Cerner, and Athena), X12 clearinghouses, FHIR servers, Laboratory Information Systems (LIS), Radiology Information Systems (RIS), billing systems, and cloud applications.
 
 The platform includes WSO2 Integrator with 300+ connectors, low-code developer accelerators, and a customizable integration layer. Developers can handle custom message structures (JSON, XML, CSV, and text) and implement custom data mappings using visual tools or AI-assisted auto-mapping.
 
@@ -42,7 +42,7 @@ Developer accelerators include:
 
 ## FHIR APIs and Data Repositories
 
-FHIR provides a RESTful interface for modern healthcare interoperability, and WSO2 Open Healthcare places it at the center of the architecture. The platform includes a PostgreSQL-backed FHIR repository as a consistent source of truth.
+FHIR provides a RESTful interface for modern healthcare interoperability, and Choreo Open Healthcare Accelerator places it at the center of the architecture. The platform includes a PostgreSQL-backed FHIR repository as a consistent source of truth.
 
 To expose and govern this data, the platform offers dedicated FHIR APIs for base resources, audit, and terminology, alongside business APIs and IHE profiles. Supporting services include:
 
@@ -52,13 +52,13 @@ To expose and govern this data, the platform offers dedicated FHIR APIs for base
 
 ## Security, Privacy, and Agent Identity
 
-WSO2 Open Healthcare supports SMART-on-FHIR and mTLS to meet healthcare security and privacy requirements. The solution natively supports OpenID Connect, OAuth 2.0, SAML, and SCIM, with passwordless, MFA, and adaptive authentication.
+Choreo Open Healthcare Accelerator supports SMART-on-FHIR and mTLS to meet healthcare security and privacy requirements. The solution natively supports OpenID Connect, OAuth 2.0, SAML, and SCIM, with passwordless, MFA, and adaptive authentication.
 
 These standards extend to AI-enabled workflows through MCP Auth and Agent Identity Management, enabling precise and consistent authorization rules for AI models. Every transaction—whether initiated by a patient-facing app or an automated AI agent—is governed by fine-grained access control and robust identity management.
 
 ## AI, MCP, and Pre-Built Use Cases
 
-WSO2 Open Healthcare is designed as a foundation for the agentic enterprise. Key AI capabilities include:
+Choreo Open Healthcare Accelerator is designed as a foundation for the agentic enterprise. Key AI capabilities include:
 
 - **Agent Management Platform** — Build, run, manage, govern, and secure agents.
 - **Agent Identity Management** — Verifiable identity and scoped permissions for every agent.

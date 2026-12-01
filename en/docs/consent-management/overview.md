@@ -8,7 +8,7 @@ description: Manage patient consent as FHIR Consent resources in WSO2 Identity S
 
 Patients decide who may see their health data, which parts of it, and for what purpose. Consent management turns those decisions into something every API can check: a patient's consent is recorded once, as a standard FHIR `Consent` resource, and enforced on every request for their data, whether it comes from a patient app, a partner, or an AI agent.
 
-WSO2 Open Healthcare stores consents in **WSO2 Identity Server**, through its Consent Management API v2. The identity server that authenticates patients and issues SMART on FHIR tokens also holds what each patient agreed to share, and with whom. This guide shows how to model FHIR consent in WSO2 Identity Server and enforce it, with a complete, runnable scenario.
+Choreo Open Healthcare Accelerator stores consents in **WSO2 Identity Server**, through its Consent Management API v2. The identity server that authenticates patients and issues SMART on FHIR tokens also holds what each patient agreed to share, and with whom. This guide shows how to model FHIR consent in WSO2 Identity Server and enforce it, with a complete, runnable scenario.
 
 ## How it works
 

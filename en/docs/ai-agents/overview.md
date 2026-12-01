@@ -10,7 +10,7 @@ Healthcare work such as prior authorization, care coordination, and claims follo
 
 Most healthcare agent pilots stall before production for exactly that reason. The agent itself is rarely the problem. The problem is that nobody can say **who the agent is, what it may touch, or what it did**.
 
-WSO2 Open Healthcare addresses both halves:
+Choreo Open Healthcare Accelerator addresses both halves:
 
 - **Build** agents in WSO2 Integrator that work on clean, standards-based FHIR data through governed tools.
 - **Govern** those agents in WSO2 Agent Manager with agent identity, scoped access, guardrails, human approval, and end-to-end tracing.
@@ -19,7 +19,7 @@ WSO2 Open Healthcare addresses both halves:
 
 The Agentic Healthcare Fabric puts WSO2 AI modules (blue) and WSO2 healthcare modules (orange) into one architecture. Every agent works through the same identity, gateways, and FHIR APIs as every other consumer, so the controls you already apply to apps also apply to agents.
 
-![The Agentic Healthcare Fabric: WSO2 AI modules and healthcare modules between consumers, systems of record, and external APIs](../assets/img/ai-agents/agentic-healthcare-fabric.png)
+![The Agentic Healthcare Fabric: consumer apps and AI gateways in front of agent management, identity, governance, FHIR APIs and MCP, integrations, and workflows over your systems of record](../assets/img/ai-agents/agentic-healthcare-fabric.svg)
 
 | Layer | What it gives an agent |
 |---|---|

@@ -90,15 +90,15 @@ function Hero(): ReactNode {
   return (
     <header className={styles.hero}>
       <div className="container">
-        <p className={styles.heroEyebrow}>WSO2 Open Healthcare</p>
+        <p className={styles.heroEyebrow}>Choreo Open Healthcare Accelerator</p>
         <Heading as="h1" className={styles.heroTitle}>
-          Trusted AI for healthcare,
+          Trusted AI governance for healthcare,
           <br />
-          <span className={styles.heroAccent}>built on real interoperability.</span>
+          <span className={styles.heroAccent}>built on a solid interoperability foundation.</span>
         </Heading>
         <p className={styles.heroSubtitle}>
           Give every healthcare agent an identity, scoped access and an audit trail,
-          with interoperability built in.
+          working through FHIR APIs connected to the systems where care data lives.
         </p>
         <div className={styles.heroButtons}>
           <Link className={styles.btnPrimary} to={DOCS_HOME}>
@@ -122,7 +122,7 @@ function Hero(): ReactNode {
 /*  Agentic Healthcare Fabric                                          */
 /* ------------------------------------------------------------------ */
 function Fabric(): ReactNode {
-  const img = useBaseUrl('/assets/img/architecture/agentic-healthcare-fabric.png');
+  const img = useBaseUrl('/assets/img/architecture/agentic-healthcare-fabric.svg');
   return (
     <section id="fabric" className={styles.fabric}>
       <div className="container">
@@ -148,7 +148,7 @@ function Fabric(): ReactNode {
         </div>
         <figure className={styles.archFigure}>
           <a href={img} target="_blank" rel="noopener noreferrer" title="Open the full-size diagram">
-            <img src={img} alt="WSO2 Agentic Healthcare Fabric: AI modules and healthcare modules between consumers, systems of record and external APIs" loading="lazy" />
+            <img src={img} alt="The Agentic Healthcare Fabric on Choreo: consumer apps and AI gateways in front of agent management, identity, governance, FHIR APIs and MCP, integrations and workflows over your systems of record" loading="lazy" />
           </a>
         </figure>
         <div className={styles.center}>
@@ -769,7 +769,7 @@ function Hie(): ReactNode {
 /*  Architecture, deployment and closing call to action                */
 /* ------------------------------------------------------------------ */
 function Architecture(): ReactNode {
-  const img = useBaseUrl('/assets/img/architecture/unified-interoperability-architecture.svg');
+  const img = useBaseUrl('/assets/img/architecture/healthcare-reference-architecture.svg');
   return (
     <section className={styles.architecture}>
       <div className="container">
@@ -782,7 +782,7 @@ function Architecture(): ReactNode {
           </p>
         </div>
         <figure className={styles.archFigure}>
-          <img src={img} alt="WSO2 Open Healthcare unified interoperability architecture" loading="lazy" />
+          <img src={img} alt="Healthcare interoperability reference architecture on Choreo: consumer apps, AI agents, MCPs and APIs over identity and access management, with AI and development tools" loading="lazy" />
         </figure>
         <div className={styles.center}>
           <Link to="/docs/architecture/overview" className={styles.textLink}>
@@ -795,7 +795,7 @@ function Architecture(): ReactNode {
 }
 
 const facts = [
-  { title: 'Open source', text: 'Built on open-source WSO2 and Ballerina foundations, with no lock-in.' },
+  { title: 'Open source', text: 'Built on open-source Choreo Labs and Ballerina foundations, with no lock-in.' },
   { title: 'Deploy anywhere', text: 'On premises, any cloud, hybrid, VMs or containers.' },
   { title: 'Built for regulated data', text: 'Security, consent and auditing designed in from the start.' },
 ];
@@ -842,7 +842,7 @@ function FinalCta(): ReactNode {
 export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
   return (
-    <Layout title="Trusted AI for healthcare" description={siteConfig.tagline}>
+    <Layout title="Trusted AI governance for healthcare" description={siteConfig.tagline}>
       {/* Marks the page so docs-only navbar items can be hidden here (see custom.css). */}
       <Head>
         <html className="homepage" />

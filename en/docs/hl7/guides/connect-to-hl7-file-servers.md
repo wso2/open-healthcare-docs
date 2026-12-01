@@ -1,13 +1,13 @@
 ---
 sidebar_position: 1
 title: "Connect to HL7 File servers"
-description: This guide explains how to connect to HL7 file servers using the WSO2 Open Healthcare.
+description: This guide explains how to connect to HL7 file servers using the Choreo Open Healthcare Accelerator.
 ---
 
 
 # Connect to HL7 File servers
 
-This guide explains how to connect to HL7 file servers using the WSO2 Open Healthcare. The WSO2 Open Healthcare provides built-in capabilities to read HL7 messages from files and process them. 
+This guide explains how to connect to HL7 file servers using the Choreo Open Healthcare Accelerator. The Choreo Open Healthcare Accelerator provides built-in capabilities to read HL7 messages from files and process them. 
 
 
 

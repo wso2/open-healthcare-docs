@@ -1,16 +1,16 @@
 ---
 sidebar_position: 6
 title: "Prerequisites"
-description: WSO2 Open Healthcare is a platform designed with API-driven interoperability, seamless and secure health data exchange capabilities.
+description: Choreo Open Healthcare Accelerator is a platform designed with API-driven interoperability, seamless and secure health data exchange capabilities.
 ---
 
 ## Overview
 
-WSO2 Open Healthcare is a platform designed with API-driven interoperability, seamless and secure health data exchange capabilities.
+Choreo Open Healthcare Accelerator is a platform designed with API-driven interoperability, seamless and secure health data exchange capabilities.
 
 API gateway created with Industry standards, provide readily available API Management capabilities inclusive of a broad spectrum of features that can be leveraged to spin up a fully functional FHIR server in a short period of time.
 
-With WSO2 Open Healthcare you can easily,
+With Choreo Open Healthcare Accelerator you can easily,
 
 - Develop a fully standardized FHIR server with pre-built FHIR API definitions.
     - 100+ OAS definition files are available in WSO2 FHIR API Hub.
@@ -21,19 +21,19 @@ With WSO2 Open Healthcare you can easily,
 - Allow third-party developers to consume FHIR APIs through the Developer Portal.
 - Using APIM as the API management layer to manage the FHIR API and to expose it to consumers.
 
-WSO2 Open Healthcare consists of an API Management component that has been developed using WSO2 API Manager as the base product and installing Healthcare related modules using the Healthcare APIM accelerator distribution.
+Choreo Open Healthcare Accelerator consists of an API Management component that has been developed using WSO2 API Manager as the base product and installing Healthcare related modules using the Healthcare APIM accelerator distribution.
 
-This section discusses the basic steps and the key concepts of FHIR APIs in the WSO2 Open Healthcare.
+This section discusses the basic steps and the key concepts of FHIR APIs in the Choreo Open Healthcare Accelerator.
 
 ## Prerequisites
 
-- Install and configure WSO2 Open Healthcare. (Refer: Quick start guide (QSG))
+- Install and configure Choreo Open Healthcare Accelerator. (Refer: Quick start guide (QSG))
 - Deployed Integration APIs. (Refer: Setting up Integration)
-    - Note: This has to be an active endpoint which responds to a FHIR payload. Not necessary to be deployed with WSO2 Open Healthcare.
+    - Note: This has to be an active endpoint which responds to a FHIR payload. Not necessary to be deployed with Choreo Open Healthcare Accelerator.
 
 ## Expose the integration as a FHIR API
 
-WSO2 Open Healthcare allows you to expose an existing FHIR integration service as a managed FHIR REST API.
+Choreo Open Healthcare Accelerator allows you to expose an existing FHIR integration service as a managed FHIR REST API.
 
 If you have already built your FHIR integration service, you can follow the steps given below to expose it as a managed API in a standard FHIR server.
 
@@ -41,7 +41,7 @@ If you have already built your FHIR integration service, you can follow the step
 
     ![Download API from FHIR API Hub](/assets/img/guides/exposing-an-api/download-api.png)
 
-    ![WSO2 Open Healthcare Publisher Portal](/assets/img/guides/exposing-an-api/oh-publisher-portal.png)
+    ![Choreo Open Healthcare Accelerator Publisher Portal](/assets/img/guides/exposing-an-api/oh-publisher-portal.png)
 
 1. Log in to WSO2 OH publisher portal and select [REST API](https://apim.docs.wso2.com/en/latest/design/create-api/create-rest-api/create-a-rest-api-from-an-openapi-definition/)
 2. Create an API by clicking **Import Open API** and uploading the OAS file (both JSON and YAML formats are supported.)
@@ -55,7 +55,7 @@ If you have already built your FHIR integration service, you can follow the step
 
 1. Sign in to Healthcare Developer Portal.
 
-    ![WSO2 Open Healthcare Developer Portal](/assets/img/guides/exposing-an-api/oh-developer-portal.png)
+    ![Choreo Open Healthcare Accelerator Developer Portal](/assets/img/guides/exposing-an-api/oh-developer-portal.png)
 
 1. Navigate to Applications tab and to create an application, click on **Add New Application** button
     1. An application is a logical representation of a physical application such as a mobile app, web app, device, etc. An API subscription is created, authenticated, and managed through an application. Find out more about applications in [Create an application](https://apim.docs.wso2.com/en/4.1.0/consume/manage-application/create-application).

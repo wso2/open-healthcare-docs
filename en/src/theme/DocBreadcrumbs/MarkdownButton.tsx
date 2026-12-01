@@ -56,12 +56,12 @@ export default function MarkdownButton({markdownUrl}: MarkdownButtonProps): Reac
 
   const getPromptWithMarkdown = () => {
     const fullUrl = getFullMarkdownUrl();
-    return `Could you read this document about WSO2 Open Healthcare ${fullUrl} so I can ask questions about it?`;
+    return `Could you read this document about Choreo Open Healthcare Accelerator ${fullUrl} so I can ask questions about it?`;
   };
 
   const getPromptWithHtml = () => {
     const fullUrl = getHtmlUrl();
-    return `Could you read this document about WSO2 Open Healthcare ${fullUrl} so I can ask questions about it?`;
+    return `Could you read this document about Choreo Open Healthcare Accelerator ${fullUrl} so I can ask questions about it?`;
   };
 
   const handleOpenInClaude = () => {

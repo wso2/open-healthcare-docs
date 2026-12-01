@@ -15,7 +15,7 @@ Download a supported base distribution of each product:
 - [WSO2 API Manager](https://wso2.com/api-platform/api-manager/) 4.6.0, 4.3.0, or 4.2.0
 - [WSO2 Identity Server](https://wso2.com/identity-platform/identity-server/) 7.3.0
 
-You download the matching WSO2 Open Healthcare accelerator for each product in [Setting up Accelerators](#setting-up-accelerators).
+You download the matching Choreo Open Healthcare accelerator for each product in [Setting up Accelerators](#setting-up-accelerators).
 
 ## Getting Started
 1. Extract the base products.
@@ -25,8 +25,8 @@ You download the matching WSO2 Open Healthcare accelerator for each product in [
 |--------------------------------------------------|----------------------------|
 | WSO2 Identity Server	                            | `<WSO2_IS_HOME>`           |
 | WSO2 API Manager	                                | `<WSO2_APIM_HOME>`         |
-| WSO2 Open Healthcare Identity Server Accelerator | 	`<WSO2_OH_IS_ACC_HOME>`   |
-| WSO2 Open Healthcare API Manager Accelerator     | 	`<WSO2_OH_APIM_ACC_HOME>` |
+| Choreo Open Healthcare Identity Server Accelerator | 	`<WSO2_OH_IS_ACC_HOME>`   |
+| Choreo Open Healthcare API Manager Accelerator     | 	`<WSO2_OH_APIM_ACC_HOME>` |
 
 
 ## Getting WSO2 Updates
@@ -67,7 +67,7 @@ For more information, see the [WSO2 Updates documentation](https://updates.docs.
 
 ## Setting up Accelerators
 
-This section guides you to set up and prepare your server to run WSO2 Open Healthcare Accelerator.
+This section guides you to set up and prepare your server to run Choreo Open Healthcare Accelerator.
 
 ### Setting Up WSO2 API Manager for Healthcare
 
@@ -113,7 +113,7 @@ The first run creates an `hc-accelerator` folder in the product home, with a `ba
 - `merge_audit.log` gets one line per run, with the date and time, the user, and the accelerator version. For example:
 
     ```
-    Mon May 31 22:01:55 +0530 2021 - john - WSO2 Open Healthcare API Manager 1.0.0 Accelerator - v1.0.0
+    Mon May 31 22:01:55 +0530 2021 - john - Choreo Open Healthcare Accelerator API Manager 1.0.0 Accelerator - v1.0.0
     ```
 
 </details>
