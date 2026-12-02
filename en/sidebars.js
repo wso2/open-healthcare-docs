@@ -18,6 +18,11 @@ const sidebars = {
           id: 'architecture/overview',
           label: 'Architecture',
         },
+        {
+          type: 'doc',
+          id: 'get-started/healthcare-protocols',
+          label: 'Supported protocols',
+        },
         'get-started/architecture',
         {
           type: 'doc',

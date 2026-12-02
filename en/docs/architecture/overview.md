@@ -5,86 +5,115 @@ sidebar_position: 1
 
 # Architecture
 
-Choreo Open Healthcare Accelerator provides a unified interoperability architecture for healthcare organizations to securely exchange, transform, and govern clinical and administrative data across systems. It is built with [Ballerina](https://ballerina.io/) and designed to support providers, payers, health information exchanges, and digital health platforms.
+Choreo Open Healthcare Accelerator is a reference architecture for connecting healthcare applications, AI agents, data and partner ecosystems on the Choreo platform. It puts one secure, standards-based layer between the apps that patients, practitioners and management use, and the systems of record that hold clinical and administrative data. It is built with [Ballerina](https://ballerina.io/) and supports providers, payers, health information exchanges and digital health platforms.
 
 ![Healthcare interoperability reference architecture](/assets/img/architecture/healthcare-reference-architecture.svg)
 
-## Overview
+## How to read the diagram
 
-The Unified Interoperability Architecture is a comprehensive, scalable model for secure bi-directional data exchange across the healthcare ecosystem. In an Open Healthcare deployment, it operates as the central orchestration engine between front-end consumers and complex systems of record, while enforcing interoperability standards, compliance requirements, and AI governance.
+The diagram colors each building block by where it comes from:
 
-## Architectural Tiers
+| Color | Meaning |
+|---|---|
+| **Choreo platform** (dark) | Platform capabilities you get with Choreo: identity and access management, integration and API management. |
+| **Choreo accelerators** (blue) | Prebuilt healthcare building blocks: FHIR APIs, MCP servers, connectors, transformers and security. You use them as they are or extend them. |
+| **Custom** (white) | What you build for your organization on top of the platform and accelerators: AI agents, business APIs, connectors, message structures and data mappings. |
 
-The architecture is organized into three tiers: Consumers, the Core Healthcare Platform, and Systems of Record.
+## Consumer apps
 
-### 1. Consumers (Front-End Interfaces)
+On the left are the people the platform serves, **patients**, **practitioners** and **management**, and the apps they use:
 
-This tier includes the users and applications that interact with healthcare services:
+- Contact center
+- Appointment booking and emergency care apps
+- Patient portals
+- Population health analytics
 
-- **Members/Patients**: Access health data, enrollment details, and care-related information through portals and apps.
-- **Providers**: Submit authorizations, process clinical interactions, and access patient and operational records.
-- **Payers**: Coordinate claims, network operations, and interoperability workflows with providers and partner systems.
+These apps don't connect to systems of record directly. They go through the AI agents, MCP servers and APIs in the core platform, so every request is authenticated, authorized and audited the same way.
 
-### 2. Core Healthcare Platform (Choreo Open Healthcare Accelerator)
+## Core platform
 
-This central layer delivers security, data normalization, workflow automation, and API-first interoperability. In Choreo Open Healthcare Accelerator, these capabilities are achieved through WSO2 API platform, WSO2 Identity platform and WSO2 Integration platform along with pre-built healthcare accelerators, APIs, connectors, and templates.
+The core platform is organized in five columns, on top of the Choreo platform layer.
 
-#### Security and Identity Management
+### AI agents
 
-- **Identity and Access Management**: Enforces access controls with SSO and MFA.
-- **Authorization**: Enables secure delegated access using SMART on FHIR, OAuth2, and OpenID Connect.
-- **Consent Management**: Enforces patient consent and data-sharing preferences across workflows.
+Agents that do healthcare work on behalf of users, such as **appointment scheduling**, **patient support** and **population health**, plus any **custom AI agents** you build. Agents reach data only through the governed MCP servers and APIs next to them, never directly through the systems of record.
 
-#### Data Management
+See [AI agents](../ai-agents/overview.md) and [Build a healthcare agent](../ai-agents/build-a-healthcare-agent.md).
 
-- **Master Patient Index (MPI)**: Resolves patient identity across multiple upstream and downstream systems.
-- **Provider Directory**: Maintains a trusted, current provider registry for routing and validation.
-- **FHIR Repository**: Stores and serves normalized healthcare data in standard FHIR representations.
+### MCPs
 
-#### Workflows (Business Logic)
+Model Context Protocol (MCP) servers give AI agents and assistants governed tools over your data:
 
-- Supports and automates core healthcare operations, including:
-  - Prior authorization and utilization management (including electronic and conversational prior authorization patterns)
-  - Claims processing workflows
-  - Member and patient enrollment workflows
+- **FHIR MCP**: exposes any FHIR API over MCP. See [FHIR MCP Server](../fhir/guides/fhir-mcp-server.md).
+- **REST API MCP**: exposes any API with an OpenAPI definition over MCP.
+- **MCP auth**: precise access controls, with the same authorization rules as your APIs.
+- **Agent identity management**: gives every agent its own identity, so you can scope, audit and revoke its access. See [Govern AI agents](../ai-agents/govern-agents.md).
 
-#### Observability and Analytics
+### APIs
 
-- **Logging and Audit Trails**: Provides end-to-end traceability required for operational reliability and regulations such as HIPAA.
-- **Reporting and Metrics**: Supports public reporting requirements and internal business analytics for service and cost optimization.
+Standards-based APIs for apps, partners and agents:
 
-#### API Management and Integration
+- **FHIR APIs**: FHIR resources with audit, terminology and validation. See [Expose FHIR APIs](../fhir/guides/expose-fhir-apis.md), [Terminology](../fhir/terminology/overview.md) and [Auditing](../secure-health-apis/guides/auditing.md).
+- **Master patient index**: matches patient identities across systems.
+- **Consent management**: records patient consent and enforces it on every request. See [Consent management](../consent-management/overview.md).
+- **OpenID Connect and OAuth 2.0 based security**, including SMART on FHIR. See [SMART on FHIR](../secure-health-apis/guides/smart-on-fhir-overview.md).
+- **Business APIs**: your own APIs for organization-specific operations.
 
-- **API Gateway and Developer Portal**: Exposes governed APIs to internal teams and external partners.
-- **Integration Engine and Pre-built Integrations**: Connects to EHR/EMR, payer, lab, and enterprise systems.
-- **Healthcare Protocol Support**: Supports and translates across FHIR, HL7, CDA, DICOM, and X12.
+### Integrations
 
-#### AI and Agent Management
+Custom integration logic that connects the APIs to your systems:
 
-- **MCP Support and Prompt Management**: Enables structured, context-aware AI integrations.
-- **Agent Identity and Rate Limiting**: Enforces trust boundaries and usage controls.
-- **Observability, Governance, and Guardrails**: Reduces hallucination risk, enforces policy boundaries, and helps ensure compliance-safe AI automation.
+- **Custom connectors** to any REST or FHIR API.
+- **Custom message structures** in JSON, XML, CSV or text.
+- **Custom data mappings**, built with visual tools or mapped automatically with AI. See [Data mappers](../concepts/data-mappers.md).
 
-### 3. Systems of Record (Back-End Data Sources)
+### Healthcare accelerators
 
-This tier contains the source systems that hold operational and clinical truth. Open Healthcare integrates bi-directionally with:
+Prebuilt building blocks that do the healthcare-specific heavy lifting:
 
-- Claim management systems
-- CRM, ERP, and billing platforms
-- Health information networks (HINs)
-- SaaS backends
-- Custom and legacy data sources (including on-premise repositories and proprietary EHRs)
+- **Connectors** for FHIR servers and EMRs, including Epic, Oracle Health (Cerner) and athenahealth. See [EMR connectivity](../emr-connectivity/guides/emr-systems-overview.md).
+- **Messaging** in FHIR, HL7, X12 and C-CDA. See [HL7](../hl7/guides/overview.md) and [C-CDA](../ccda/guides/overview.md).
+- **Security** with OAuth 2.0, basic authentication and mTLS.
+- **Transformers** from HL7 v2, C-CDA and X12 to FHIR. See [HL7 v2 to FHIR](../data-transformation/guides/hl7v2-fhir.md) and [C-CDA to FHIR](../data-transformation/guides/ccda-to-fhir.md).
 
-## Data Flow and System Value
+For ready-to-deploy services built from these accelerators, see [Prebuilt services](../prebuilt-services/overview.md).
 
-The architecture enables a controlled, bi-directional data lifecycle:
+### Choreo platform layer
 
-1. The Core Healthcare Platform ingests data from systems of record and normalizes it through standards-aligned models and integration pipelines.
-2. Governed APIs deliver that data securely to consumer applications and partner ecosystems.
-3. Incoming requests from consumers are validated, authorized, audited, and routed back into source systems with full traceability.
+Underneath all five columns, the Choreo platform provides **identity and access management** (with an optional customer data service add-on), **integration** and **API management**. Every agent, MCP server, API and integration runs on this layer, so identity, access control, traffic management and observability work the same way across all of them.
 
-By abstracting legacy complexity and applying strong security, compliance controls, and AI guardrails, Open Healthcare helps organizations become interoperable, audit-ready, and prepared for next-generation intelligent workflows.
+## Systems of record
 
-## Related Topics
+On the right are the systems that hold clinical and administrative data. The platform connects to them in both directions:
 
-- [Getting Started](../get-started/introduction.md)
+- EMR and EHR systems, such as Oracle Health (Cerner), Epic, athenahealth and other FHIR servers
+- Laboratory information systems (LIS)
+- Radiology information systems (RIS)
+- Pharmacy management systems
+- Billing and financial management systems
+
+## AI, development tools and digitalization
+
+Below the core platform are the capabilities that help you build on it:
+
+- **AI**: the models and AI services that agents and AI-assisted data mappings use.
+- **Development tools**:
+  - **FHIR package generation tool**: generates Ballerina packages from FHIR implementation guides.
+  - **FHIR API template generation**: generates FHIR API service templates. See [FHIR resource API template](../fhir/guides/fhir-resource-api-template.md).
+  - **CDS template generation**: generates clinical decision support service templates.
+  - **Healthcare Copilot**: AI assistance for building healthcare integrations.
+- **Digitalization**: moving manual and paper-based healthcare processes onto the platform.
+
+## Data flow
+
+1. Healthcare accelerators and integrations read data from systems of record and normalize it to FHIR.
+2. APIs and MCP servers expose that data to consumer apps and AI agents, with authentication, consent and audit applied to every call.
+3. Requests from apps and agents are validated, authorized, audited and routed back to the systems of record, with full traceability.
+
+Because every consumer, human or AI, goes through the same governed layer, you add new apps and agents without new point-to-point connections or new security models.
+
+## Related topics
+
+- [Introduction](../get-started/introduction.md)
+- [AI agents](../ai-agents/overview.md)
+- [Prebuilt services](../prebuilt-services/overview.md)
