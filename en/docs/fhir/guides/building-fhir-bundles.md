@@ -6,7 +6,7 @@ description: FHIR Bundles are used to bundle multiple resources into a single re
 
 # Building FHIR Bundles
 
-FHIR Bundles are used to bundle multiple resources into a single request. This guide explains how to build FHIR Bundles in WSO2 Open Healthcare. The WSO2 Open Healthcare provides a set of built-in capabilities to construct FHIR Bundles.
+FHIR Bundles are used to bundle multiple resources into a single request. This guide explains how to build FHIR Bundles in Choreo Open Healthcare Accelerator. The Choreo Open Healthcare Accelerator provides a set of built-in capabilities to construct FHIR Bundles.
 
 
 

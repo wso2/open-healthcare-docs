@@ -18,11 +18,11 @@ The key features of the FHIR specification are:
 5. **Support for Multiple Formats**: FHIR supports data representation in JSON, XML, and RDF formats, making it compatible with various systems and easier to work with in different programming environments.
 6. **Security**: FHIR incorporates standard security protocols, including OAuth2 and SMART on FHIR, to ensure that patient data is securely accessed and shared.
 
-WSO2 Open Healthcare provides a comprehensive set of features/tools to support the FHIR-based digital transformation and compliance needs of any payer, provider, or related business.
+Choreo Open Healthcare Accelerator provides a comprehensive set of features/tools to support the FHIR-based digital transformation and compliance needs of any payer, provider, or related business.
 
 
 
-Follow the guides below to learn how to work with FHIR in WSO2 Open Healthcare:
+Follow the guides below to learn how to work with FHIR in Choreo Open Healthcare Accelerator:
 
 - [Populating FHIR resources](../../fhir/guides/populating-fhir-resources.md)
 - [Parsing and Serializing](../../fhir/guides/parsing-and-serializing.md)

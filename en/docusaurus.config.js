@@ -14,8 +14,8 @@ function staticAsset(path) {
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Healthcare Solution Documentation',
-  tagline: 'Documentation for WSO2 Open Healthcare Accelerator',
+  title: 'Choreo Open Healthcare Accelerator',
+  tagline: 'Documentation for Choreo Open Healthcare Accelerator',
   favicon: 'img/favicon.svg',
   url: 'https://healthcare.docs.choreolabs.com',
   baseUrl,
@@ -63,6 +63,10 @@ const config = {
       }),
     ],
   ],
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'icon', href: staticAsset('img/favicon.ico'), sizes: '32x32'}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: staticAsset('img/apple-touch-icon.png')}},
+  ],
   stylesheets: [
     staticAsset('/assets/css/ohtheme.css'),
     staticAsset('/assets/css/blue-palette-alt1.css'),
@@ -87,25 +91,28 @@ const config = {
         },
       },
       navbar: {
-        title: 'WSO2 Open Healthcare',
+        title: 'Choreo Open Healthcare Accelerator',
         logo: {
-          alt: 'WSO2 Open Healthcare Logo',
+          alt: 'Choreo Open Healthcare Accelerator Logo',
           src: 'img/logo.svg',
           srcDark: 'img/logo-dark.svg',
         },
         items: [
-          {to: '/docs/get-started/architecture', label: 'Get Started', position: 'left'},
-          {to: '/docs/fhir/guides/overview-of-fhir', label: 'FHIR', position: 'left'},
-          {to: '/docs/hl7/guides/overview', label: 'HL7', position: 'left'},
+          {to: '/docs/get-started/introduction', label: 'Documentation', position: 'left'},
+          {to: '/docs/get-started/architecture', label: 'Get Started', position: 'left', className: 'navbar-docs-only'},
+          {to: '/docs/fhir/guides/overview-of-fhir', label: 'FHIR', position: 'left', className: 'navbar-docs-only'},
+          {to: '/docs/hl7/guides/overview', label: 'HL7', position: 'left', className: 'navbar-docs-only'},
           {
             to: '/docs/data-transformation/guides/hl7v2-fhir',
             label: 'Data Transformation',
             position: 'left',
+            className: 'navbar-docs-only',
           },
           {
             to: '/docs/secure-health-apis/guides/smart-on-fhir-overview',
             label: 'Security',
             position: 'left',
+            className: 'navbar-docs-only',
           },
           {
             href: 'https://github.com/wso2/open-healthcare-docs',
@@ -152,7 +159,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} WSO2 LLC. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Choreo Labs LLC. Built with Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,

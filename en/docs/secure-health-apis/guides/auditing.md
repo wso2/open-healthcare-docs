@@ -5,7 +5,7 @@ sidebar_position: 3
 
 # Auditing & Provenance
 
-Comprehensive audit logging is essential for healthcare compliance (HIPAA, GDPR) and security monitoring. WSO2 Open Healthcare records FHIR interactions as [AuditEvent](https://hl7.org/fhir/R4/auditevent.html) resources through a dedicated audit service that integrates with FHIR facade APIs built using the Ballerina FHIR R4 service type.
+Comprehensive audit logging is essential for healthcare compliance (HIPAA, GDPR) and security monitoring. Choreo Open Healthcare Accelerator records FHIR interactions as [AuditEvent](https://hl7.org/fhir/R4/auditevent.html) resources through a dedicated audit service that integrates with FHIR facade APIs built using the Ballerina FHIR R4 service type.
 
 ## Overview
 

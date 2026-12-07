@@ -10,7 +10,7 @@ This guide walks through the steps to generate an OpenAPI specification from a F
 
 ## Prerequisites
 
-1. Install and setup [WSO2 Open Healthcare](./manual.md).
+1. Install and setup [Choreo Open Healthcare Accelerator](./manual.md).
 2. Install the [Ballerina](https://ballerina.io/downloads/installation-options/) CLI, Swan Lake 2201.12.0 (Update 12) or later. The Health Tool commands below run with `bal`.
 3. A FHIR Implementation Guide (IG) to generate the API.
 

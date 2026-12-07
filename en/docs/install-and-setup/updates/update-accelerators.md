@@ -13,8 +13,8 @@ To get updates for the Healthcare solution we need to get the update for two sep
 
 * Download the GA/ Vanilla pack of the wso2 base products like APIM or MI.
 * Update the base products to the latest/ desired update level.
-* Download the GA/ Vanilla pack of the WSO2 Open Healthcare accelerators.
-* Update the WSO2 Open Healthcare accelerators to the latest/ desired update level.
+* Download the GA/ Vanilla pack of the Choreo Open Healthcare accelerators.
+* Update the Choreo Open Healthcare accelerators to the latest/ desired update level.
 * Then apply the accelerators on top of the base products. Please read more about [installation of accelerator](/install-and-setup/manual).
 
 ![Update process](/assets/img/install-and-setup/updates/update-oh-accelerator.png)

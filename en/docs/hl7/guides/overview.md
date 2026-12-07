@@ -10,9 +10,9 @@ HL7v2 is a messaging standard developed by Health Level Seven International (HL7
 
 HL7v2 messages are structured as a sequence of segments, where each segment contains one or more fields separated by delimiters. Each message type serves a specific purpose, such as patient admission, transfer, lab orders, etc. HL7v2 has several versions (e.g., v2.3, v2.5, v2.7), with v2.3 and v2.5 being the most widely adopted.
 
-WSO2 Open Healthcare supports multiple HL7v2 versions, allowing integration with various healthcare systems. It offers message routing, transformation, and validation capabilities, ensuring that HL7v2 messages are accurately processed and delivered.
+Choreo Open Healthcare Accelerator supports multiple HL7v2 versions, allowing integration with various healthcare systems. It offers message routing, transformation, and validation capabilities, ensuring that HL7v2 messages are accurately processed and delivered.
 
-Follow the guides below to learn how to work with HL7 messages in WSO2 Open Healthcare:
+Follow the guides below to learn how to work with HL7 messages in Choreo Open Healthcare Accelerator:
 
   - [Populating HL7 messages](../../hl7/guides/populating-hl7-message.md)
   - [Parsing and Serializing](../../hl7/guides/parsing-and-serializing.md)

@@ -1,13 +1,13 @@
 ---
 sidebar_position: 4
 title: "Implement a HL7 Server Listener"
-description: This guide explains how to implement a HL7 server listener using the WSO2 Open Healthcare.
+description: This guide explains how to implement a HL7 server listener using the Choreo Open Healthcare Accelerator.
 ---
 
 
 # Implement a HL7 Server Listener
 
-This guide explains how to implement a HL7 server listener using the WSO2 Open Healthcare. The HL7 server listener listens for HL7 messages on a specified port and processes the messages. The HL7 server listener is a key component in the healthcare integration process, as it allows you to receive HL7 messages from external systems and process them according to your requirements.
+This guide explains how to implement a HL7 server listener using the Choreo Open Healthcare Accelerator. The HL7 server listener listens for HL7 messages on a specified port and processes the messages. The HL7 server listener is a key component in the healthcare integration process, as it allows you to receive HL7 messages from external systems and process them according to your requirements.
 
 
 

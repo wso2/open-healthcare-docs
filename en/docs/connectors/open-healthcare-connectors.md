@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
-title: "WSO2 Open Healthcare connectors"
-description: Documentation page for WSO2 Open Healthcare integrations using Ballerina.
+title: "Choreo Open Healthcare Accelerator connectors"
+description: Documentation page for Choreo Open Healthcare Accelerator integrations using Ballerina.
 ---
 
-# WSO2 Open Healthcare connectors
+# Choreo Open Healthcare Accelerator connectors
