@@ -1,0 +1,274 @@
+---
+title: Open Healthcare
+description: Give every healthcare agent an identity, scoped access and end-to-end tracing, while making your systems interoperable across any healthcare standard.
+type: concept
+layout: overview
+sidebar_label: Home
+sidebar_position: 0
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+Give every healthcare agent an identity, scoped access and end-to-end tracing, while making your systems interoperable across any healthcare standard.
+
+[![The Agentic Healthcare Fabric on Choreo: consumer apps and AI gateways in front of agent management, identity, governance, FHIR APIs and MCP, integrations and workflows over your systems of record](../assets/img/architecture/agentic-healthcare-fabric.svg)](../assets/img/architecture/agentic-healthcare-fabric.svg)
+
+[Read the whitepaper →](https://choreolabs.com/library/whitepapers/agentic-healthcare-enterprise-why-interoperability-was-just-beginning/)
+
+## Interoperability first, then agents you can trust
+
+An agent is only as safe as the data and the access it is given. Build a clean, standards-based data layer first, then put agents on top of it that work through the same governed APIs and controls as every other consumer.
+
+### 1. Connect
+
+Prebuilt connectors reach the systems where care data lives, whether they speak FHIR, HL7, DICOM or a proprietary API.
+
+- [EMR connectivity](./emr-connectivity/index.mdx)
+- [FHIR connector](./fhir/connecting-to-fhir-repositories/fhir-repository-connector.mdx)
+- [HL7 connector](./working-with-hl7/connecting-to-hl7-servers/connect-to-hl7-tcp-servers.mdx)
+- [DICOM](./working-with-dicom/index.mdx)
+
+### 2. Standardize
+
+Parse, validate and transform clinical data so every downstream app and agent works from the same FHIR model.
+
+- [FHIR](./fhir/index.mdx)
+- [HL7 v2](./working-with-hl7/index.mdx)
+- [C-CDA](./working-with-c-cda/index.mdx)
+- [DICOM](./working-with-dicom/index.mdx)
+- [Prebuilt mappers](./data-transformation/index.mdx)
+
+### 3. Expose secure APIs
+
+Put FHIR APIs in front of existing systems and open them safely to apps, payers, partners and patients.
+
+- [Expose FHIR APIs](./fhir/guides/expose-fhir-apis.mdx)
+- [FHIR search](./fhir/build-your-own-facade/search/overview.mdx)
+- [SMART on FHIR](./security-and-smart-on-fhir/index.mdx)
+
+### 4. Expose MCPs
+
+Give agents and AI assistants tools over the same governed APIs your apps use, instead of direct access to your data.
+
+- [FHIR MCP Server](./fhir/fhir-mcp-server.mdx)
+- [Connect an MCP client](./fhir/fhir-mcp-server.mdx#connect-an-mcp-client)
+
+### 5. Configure AI gateway
+
+Agents reach models, MCP tools and external APIs through the gateway, so you apply security and usage policies in one place.
+
+### 6. Build AI agents
+
+Design agents in Choreo Integrator with instructions, memory and tools, and make them durable for clinical and payer workflows that run for days.
+
+- [Build healthcare agents](./ai-agents/build-a-healthcare-agent.mdx)
+- [Durable agents](./ai-agents/durable-agents.mdx)
+- [FHIR MCP Server](./fhir/fhir-mcp-server.mdx)
+
+### 7. Run and govern agents
+
+Manage every agent centrally, see exactly what it did, check that it keeps doing the right thing, and limit what it can touch.
+
+- [Agent tracing](./ai-agents/govern-agents.mdx#step-3-run-the-agent-and-view-its-traces)
+- [Agent identity](./ai-agents/govern-agents.mdx#agent-identity)
+- [Agent evaluation](./ai-agents/govern-agents.mdx#agent-evaluation)
+
+## The interoperability layer underneath
+
+Consumers, a core healthcare platform and your systems of record, connected through one secure, standards-based layer.
+
+![Healthcare interoperability reference architecture on Choreo: consumer apps, AI agents, MCPs and APIs over identity and access management, with AI and development tools](../assets/img/architecture/healthcare-reference-architecture.svg)
+
+[Explore the architecture →](./get-started/overview.mdx)
+
+## Open-source building blocks, ready to run
+
+Apache 2.0 licensed components you can run today and own outright: a FHIR Server, a FHIR MCP Server, a FHIR Terminology Server and a catalog of prebuilt services.
+
+<Cards look="described">
+
+- **FHIR Server** *FHIR repository*
+
+  A fast, lightweight FHIR R4 server written in Go and backed by PostgreSQL.
+
+  [Docs](https://wso2.github.io/fhir-server/docs/) · [GitHub](https://github.com/wso2/fhir-server)
+
+- **FHIR MCP Server** *AI access*
+
+  Exposes any FHIR server or API as MCP tools for AI assistants and agents.
+
+  [Docs](./fhir/fhir-mcp-server.mdx) · [GitHub](https://github.com/wso2/fhir-mcp-server)
+
+- **FHIR Terminology Service** *Terminology*
+
+  A FHIR R4 terminology service for CodeSystems, ValueSets and ConceptMaps.
+
+  [Docs](./fhir/terminology/overview.mdx) · [GitHub](https://github.com/wso2/open-healthcare-prebuilt-services/tree/main/terminology/terminology-service)
+
+- **Prebuilt services** *Ready to deploy*
+
+  Ready-made healthcare services you can deploy as they are or extend.
+
+  [Docs](./prebuilt-services/index.mdx) · [GitHub](https://github.com/wso2/open-healthcare-prebuilt-services)
+
+</Cards>
+
+## Agentic prior authorization, built on Choreo Platform
+
+Build an agent harness on the platform for any healthcare workflow. This one automates prior authorization: specialist agents read each request, check it against the payer's policy and draft a cited decision for the review team, alongside your existing utilization management stack.
+
+[![Choreo Labs ePA Agent demo (video)](../assets/img/home/epa-agent-poster.jpg)](../assets/video/epa-agent.mp4)
+
+Specialist agents:
+
+1. Policy extraction
+2. Eligibility
+3. Coverage criteria
+4. Clinical evidence
+5. Decision synthesis
+
+## Build a health information exchange on open standards
+
+The OpenHIE reference implementation puts an interoperability layer between the systems that create care data and the shared registries and records the whole exchange relies on.
+
+![Health information exchange on open standards: patients, clinicians and health authorities use point-of-service systems that connect to the interoperability layer (ingress, routing, HL7 v2 and C-CDA to FHIR, publish and subscribe, audit events), which connects to the client registry, shared health record, terminology service, audit service and your own facility and health worker registries](../assets/img/architecture/hie-architecture.svg)
+
+<Cards look="described">
+
+- **Point-of-service systems**
+
+  The EMRs, labs, pharmacies and apps that create care data connect to the exchange in the standard they already use.
+
+- **Interoperability layer**
+
+  The central message router of the exchange. It receives FHIR and HL7 v2 messages, routes them to the right services and publishes audit events.
+
+  [Reference implementation](https://github.com/wso2/reference-implementation-openhie/tree/main/iol)
+
+- **Client registry (MPI)**
+
+  A standards-based master patient index that keeps one trusted identity for each patient across the exchange.
+
+  [Client registry](https://github.com/wso2/reference-implementation-openhie/tree/main/cr)
+
+- **FHIR Server**
+
+  Holds the shared record for the exchange: a fast, lightweight FHIR R4 server written in Go and backed by PostgreSQL.
+
+  [FHIR Server](https://wso2.github.io/fhir-server/docs/)
+
+- **FHIR Terminology Service**
+
+  A FHIR R4 terminology service for the CodeSystems, ValueSets and ConceptMaps the exchange shares.
+
+  [Terminology Server](./fhir/terminology/overview.mdx)
+
+- **Audit service**
+
+  Records exchange transactions as FHIR AuditEvents, so you can show who accessed which record and when.
+
+  [Audit service](./prebuilt-services/security-and-audit-services.mdx#audit-service)
+
+- **Facility and health worker registries**
+
+  Keep the facility and health worker registries you already run. The interoperability layer routes to them like any other service in the exchange.
+
+</Cards>
+
+## Built for your organization
+
+Interoperability for your data, and trusted AI governance for your agents.
+
+<Tabs>
+
+<TabItem value="payers" label="Payers">
+
+**Adopt AI while gaining regulatory compliance and interoperability**
+
+Meet interoperability regulations for member data, and let governed agents speed up payer workflows, including prior authorization.
+
+- **CMS-0057-F APIs.** Patient Access, Provider Access and Payer-to-Payer, ready to deploy.
+- **Agentic prior authorization.** A reference agent harness automates prior authorization alongside your existing UM stack, so reviewers open cases already analyzed.
+- **Any payer workflow.** Build and govern any agentic payer workflow, such as claims, appeals or referrals, on the same platform.
+- **Traceable automation.** Every agent has an identity, scoped access and a trace of every step.
+
+Start from:
+
+- [CMS-0057-F reference implementation](https://github.com/wso2/reference-implementation-cms0057f)
+- [Durable prior authorization agent](./ai-agents/durable-agents.mdx)
+- [Govern AI agents](./ai-agents/govern-agents.mdx)
+
+</TabItem>
+
+<TabItem value="providers" label="Providers">
+
+**Unify clinical data and put governed AI to work for clinicians**
+
+Bring your EMRs together in FHIR, and give clinicians agents that take on the paperwork.
+
+- **One patient record.** A FHIR view across Epic, Oracle Health (Cerner) and athenahealth.
+- **Every format to FHIR.** HL7 v2, C-CDA and DICOM, plus ONC (g)(10) APIs.
+- **Clinical AI workflows.** Agents for prior authorization submissions, appeals, referrals, and documentation and coding support.
+- **Safe AI on patient data.** Access limited by SMART on FHIR scopes and consent.
+
+Start from:
+
+- [EHR connectors](./emr-connectivity/index.mdx)
+- [Protocol support](./get-started/healthcare-protocols.mdx)
+- [Build healthcare agents](./ai-agents/build-a-healthcare-agent.mdx)
+
+</TabItem>
+
+<TabItem value="healthtech" label="Health tech">
+
+**Ship interoperable products and governed AI features faster**
+
+Start from an open-source FHIR stack, plug into any EMR and add AI safely.
+
+- **Faster time to market.** An open-source FHIR server and terminology service.
+- **Works with any EMR.** Prebuilt EMR connectors and SMART on FHIR app launch.
+- **AI on clinical data.** FHIR MCP Server gives agents FHIR tools.
+- **Trusted governance.** Agent identity, tracing and evaluation, within your API rules.
+
+Start from:
+
+- [FHIR Server](https://wso2.github.io/fhir-server/docs/)
+- [FHIR MCP Server](./fhir/fhir-mcp-server.mdx)
+- [Build healthcare agents](./ai-agents/build-a-healthcare-agent.mdx)
+
+</TabItem>
+
+<TabItem value="government" label="Government">
+
+**Build health information exchanges that are ready for AI**
+
+Link hospitals, clinics, labs and registries through one interoperability layer.
+
+- **Network-wide exchange.** OpenHIE layer for FHIR, HL7 v2, C-CDA and DICOM.
+- **Trusted patient identity.** A client registry (MPI) matches patients across facilities.
+- **Shared records.** Shared health records, terminology and encounter notifications.
+- **AI under strict controls.** Consent, agent identity and tracing on every action.
+
+Start from:
+
+- [OpenHIE reference implementation](https://github.com/wso2/reference-implementation-openhie)
+- [Client registry (MPI)](https://github.com/wso2/reference-implementation-openhie/tree/main/cr)
+- [FHIR Subscriptions broker](https://github.com/wso2/reference-implementation-fhirsubscriptions-broker)
+- [Govern AI agents](./ai-agents/govern-agents.mdx)
+
+</TabItem>
+
+</Tabs>
+
+- **Open source.** Built on open-source Choreo Labs and Ballerina foundations, with no lock-in.
+- **Deploy anywhere.** On premises, any cloud, hybrid, VMs or containers.
+- **Built for regulated data.** Security, consent and auditing designed in from the start.
+
+## Start building
+
+Guides, samples and API references for every capability on this page.
+
+[Read the documentation →](./get-started/introduction.mdx)
+
+[Quick start →](./get-started/open-healthcare-quickstart.mdx)

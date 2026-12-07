@@ -1,0 +1,59 @@
+---
+title: Supported healthcare protocols
+description: The healthcare protocols Choreo Open Healthcare Accelerator supports, with links to the guides for each.
+type: quick-start
+sidebar_label: Supported protocols
+sidebar_position: 3
+---
+
+Choreo Open Healthcare Accelerator works with the healthcare protocols your systems already use. You can parse, validate and build messages in each protocol, map them to FHIR, and expose the result as secure FHIR APIs.
+
+| Protocol | What it's used for | Start here |
+|---|---|---|
+| **FHIR R4** | Exchanging clinical and administrative data through REST APIs | [Working with FHIR](../fhir/index.mdx) |
+| **HL7 v2** | Messages between systems inside a care organization, such as admissions, orders and results | [Working with HL7](../working-with-hl7/index.mdx) |
+| **C-CDA** | Clinical documents for transitions of care, patient download and health information exchange | [Working with C-CDA](../working-with-c-cda/index.mdx) |
+| **DICOM** | Medical images and imaging metadata from modalities and PACS | [Working with DICOM](../working-with-dicom/index.mdx) |
+| **SMART on FHIR** | Authorizing apps and users to access FHIR APIs | [SMART on FHIR](../security-and-smart-on-fhir/index.mdx) |
+
+## FHIR
+
+Build, parse and validate FHIR R4 resources, and expose your systems as FHIR APIs.
+
+- [Populating FHIR resources](../fhir/guides/populating-fhir-resources.mdx), [parsing and serializing](../fhir/guides/parsing-and-serializing.mdx) and [building bundles](../fhir/guides/building-fhir-bundles.mdx)
+- [Validation](../fhir/validation/validation.mdx) against profiles, terminology and custom rules
+- [Terminology](../fhir/terminology/overview.mdx) for code systems such as SNOMED CT, LOINC and ICD-10-CM
+- [Search](../fhir/build-your-own-facade/search/overview.mdx) and [operations](../fhir/build-your-own-facade/operations/overview.mdx) in the FHIR APIs you build
+- [FHIR MCP Server](../fhir/fhir-mcp-server.mdx) to give AI agents FHIR tools
+
+## HL7 v2
+
+Work with HL7 v2 messages, and send and receive them over the network.
+
+- [Populating](../working-with-hl7/handling-hl7-messages/populating-hl7-message.mdx), [parsing and serializing](../working-with-hl7/handling-hl7-messages/parsing-and-serializing.mdx) and [validating](../working-with-hl7/handling-hl7-messages/validation.mdx) messages
+- [Custom HL7 messages](../working-with-hl7/handling-hl7-messages/custom-hl7-message.mdx) for site-specific segments
+- [Connect to HL7 servers over MLLP/TCP](../working-with-hl7/connecting-to-hl7-servers/connect-to-hl7-tcp-servers.mdx) or [file servers](../working-with-hl7/connecting-to-hl7-servers/connect-to-hl7-file-servers.mdx), or run your own [HL7 server listener](../working-with-hl7/build-your-own-hl7-server/hl7-server-listener.mdx)
+- [Map HL7 v2 messages to FHIR](../data-transformation/index.mdx)
+
+## C-CDA
+
+Read clinical documents and turn them into FHIR.
+
+- [Read C-CDA documents](../working-with-c-cda/reading-ccda-documents.mdx)
+- [Map C-CDA to FHIR](../data-transformation/ccda-to-fhir.mdx)
+- [Ingest C-CDA documents into a FHIR server](../working-with-c-cda/ingest-ccda-to-fhir.mdx)
+
+## DICOM
+
+Read imaging metadata and make it available as FHIR.
+
+- [Parse DICOM files](../working-with-dicom/parsing-dicom-files.mdx)
+- [Map DICOM to a FHIR ImagingStudy](../working-with-dicom/dicom-to-fhir-imagingstudy.mdx)
+
+## SMART on FHIR
+
+Secure the FHIR APIs you expose so apps and users get only the data they're allowed to see.
+
+- [SMART on FHIR overview](../security-and-smart-on-fhir/index.mdx)
+- [Configure SMART on FHIR](../security-and-smart-on-fhir/configure-smart-on-fhir.mdx)
+- [Consent management](../consent-management/index.mdx) and [auditing](../security-and-smart-on-fhir/auditing.mdx)

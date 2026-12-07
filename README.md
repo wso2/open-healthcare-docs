@@ -1,64 +1,61 @@
-# Choreo Open Healthcare Accelerator Documentation
+# open-healthcare-docs
 
-This is the source documentation of Choreo Open Healthcare Accelerator. The site is built with [Docusaurus](https://docusaurus.io/), and its source lives in the `en` folder.
+The Open Healthcare documentation for Choreo Labs Docs, published at https://choreolabs.com/documentation.
 
-## Prerequisites
+## Write on `docs-v2`
 
-To run the project locally, install [Node.js](https://nodejs.org/) version 20 or later (version 18 is the minimum) and npm.
+Write on `docs-v2`, and open your pull requests to it. That is the content Choreo Labs Docs is built from.
 
-You don't need Python. The `requirements.txt` file at the repository root is left over from the previous MkDocs site and is not used by the Docusaurus build.
+The legacy branches keep the old site until it goes offline. Nothing converts them any more: a change made on a legacy branch after its cutover tag does not reach Choreo Labs Docs. Make that change on `docs-v2` too.
 
-## Run the project locally (dev mode)
+| Legacy branch | Converted up to the tag |
+|---|---|
+| `main` | `docs-v2-cutover/main` |
 
-**Clone the repo**
-
-```bash
-git clone https://github.com/wso2/open-healthcare-docs.git
-```
-
-**Install the dependencies**
+To list the changes made on a legacy branch after its cutover tag:
 
 ```bash
-cd open-healthcare-docs/en
-npm install
+git fetch origin --tags
+git log --oneline docs-v2-cutover/main..origin/main
 ```
 
-Run `npm install` again whenever `package.json` changes.
+## Layout
 
-**Run Docusaurus**
+| Branch | Doc space folder | Edition folders |
+|---|---|---|
+| `docs-v2` | `healthcare/` | `main/` (Open Healthcare) |
 
-Run the following command from inside `open-healthcare-docs/en`:
+Each Doc space folder holds:
+
+- `docspace.yaml`, the Doc space manifest: its Editions, their order and its menus.
+- One Edition folder per Edition, each with:
+  - `edition.yaml`: which Edition the folder is (Doc space, id, name, variables). The tools read this file, not the folder's name or the branch's name.
+  - `docs/`: the pages. The folders are the menu.
+  - `assets/`: images and downloads.
+  - `redirects.yaml`: pages that moved.
+
+A `next/` folder is the next version, not published yet.
+
+## Preview your change
+
+You need Node.js 22 or later. No login is needed: the tools are the public npm package `@choreolabs/docs`.
 
 ```bash
-npm run start
+npx @choreolabs/docs preview <doc space>/<edition folder>
 ```
 
-The site opens at [http://localhost:3000](http://localhost:3000) and reloads as you edit. To use a different port, pass it after `--`:
+For example, `npx @choreolabs/docs preview healthcare/main`. It serves the Edition at http://localhost:3000, in the menus of the published site, and reloads when you save.
+
+## Check your change
 
 ```bash
-npm run start -- --port 3311
+npx @choreolabs/docs check <doc space>/<edition folder> --base origin/docs-v2
 ```
 
-## Build the site
+It runs the checks a pull request runs. The last line says `Result: pass` or `Result: fail`. Pull requests have no automatic checks yet; they come with the next Platform release.
 
-Build the production site and serve it locally, from inside `open-healthcare-docs/en`:
+## Help
 
-```bash
-npm run serve
-```
+`npx @choreolabs/docs help` lists the tasks and the commands; `npx @choreolabs/docs help write-a-page` is the place to start. Agents: see `AGENTS.md`.
 
-This runs a full build and then serves it at [http://localhost:3000](http://localhost:3000). The build reports broken links and broken Markdown links as warnings, so run it before you open a pull request.
-
-To only build, without serving, run `npm run build`. The output goes to `en/build`.
-
-## Sample downloads
-
-Sample projects that guides offer for download are zip files in `en/static/assets/attachments`. The repository's `.gitignore` excludes `*.zip`, so add new samples with `git add -f`, for example:
-
-```bash
-git add -f en/static/assets/attachments/ai-agents/prior-auth-agent.zip
-```
-
-## License
-
-Licenses this source under the Apache License, Version 2.0 ([LICENSE](LICENSE)), You may not use this file except in compliance with the License.
+Licensed under the Apache License 2.0 (`LICENSE`).
