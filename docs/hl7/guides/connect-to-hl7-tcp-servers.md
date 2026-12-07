@@ -4,7 +4,7 @@ title: "Connect to HL7 TCP servers"
 
 # Connect to HL7 TCP servers
 
-This guide explains how to connect to HL7 TCP servers using the WSO2 Open Healthcare. The WSO2 Open Healthcare provides built-in capabilities to connect to HL7 TCP servers and send HL7 messages over the TCP. The TCP transport is commonly used to exchange HL7 messages between healthcare systems, such as hospital information systems (HIS), laboratory information systems (LIS), and electronic health record (EHR) systems.
+This guide explains how to connect to HL7 TCP servers using the Choreo Open Healthcare Accelerator. The Choreo Open Healthcare Accelerator provides built-in capabilities to connect to HL7 TCP servers and send HL7 messages over the TCP. The TCP transport is commonly used to exchange HL7 messages between healthcare systems, such as hospital information systems (HIS), laboratory information systems (LIS), and electronic health record (EHR) systems.
 
 The following example demonstrates how to connect to an HL7 TCP server using Ballerina HL7 client.
 

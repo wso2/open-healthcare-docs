@@ -19,6 +19,6 @@ Electronic Medical Record (EMR) and Electronic Health Record (EHR) systems manag
 | [Cerner (Oracle Health)](https://www.oracle.com/health/) | A leading EHR provider with tools for managing patient records, clinical workflows, and population health across multiple facilities. |
 | [AthenaHealth](https://www.athenahealth.com/) | A cloud-based EHR platform focused on ease of use, interoperability, and streamlined clinical and administrative workflows. |
 
-## Connecting with WSO2 Open Healthcare
+## Connecting with Choreo Open Healthcare Accelerator
 
-WSO2 Open Healthcare provides pre-built connectors for Epic, Cerner, and Athena, and supports generating connectors for any FHIR-based or proprietary EHR system. See [Connecting to EHR/EMR Systems](./emr-connector.md) for setup instructions and examples.
+Choreo Open Healthcare Accelerator provides pre-built connectors for Epic, Cerner, and Athena, and supports generating connectors for any FHIR-based or proprietary EHR system. See [Connecting to EHR/EMR Systems](./emr-connector.md) for setup instructions and examples.

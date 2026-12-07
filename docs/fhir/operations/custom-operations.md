@@ -4,7 +4,7 @@ title: "Developing Custom Operations"
 
 # Developing Custom Operations
 
-WSO2 Open Healthcare allows you to define and implement custom FHIR operations tailored to your organization's needs. Standard operation methods are generated from IG definitions by the Health Tool; register only operations outside the IG as custom operations in `api_config.bal`.
+Choreo Open Healthcare Accelerator allows you to define and implement custom FHIR operations tailored to your organization's needs. Standard operation methods are generated from IG definitions by the Health Tool; register only operations outside the IG as custom operations in `api_config.bal`.
 
 ## Defining a Custom Operation
 

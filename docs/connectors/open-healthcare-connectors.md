@@ -1,5 +1,5 @@
 ---
-title: "WSO2 Open Healthcare connectors"
+title: "Choreo Open Healthcare Accelerator connectors"
 ---
 
-# WSO2 Open Healthcare connectors
+# Choreo Open Healthcare Accelerator connectors

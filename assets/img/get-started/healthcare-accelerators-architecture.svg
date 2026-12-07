@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1080" viewBox="0 0 2000 1080" role="img" aria-labelledby="t d">
-<title id="t">WSO2 Open Healthcare accelerators and architecture</title>
+<title id="t">Choreo Open Healthcare accelerators and architecture</title>
 <desc id="d">Consumer apps used by patients, practitioners and management connect to the WSO2 healthcare platform. The platform provides AI agents, MCPs, APIs, integrations and healthcare accelerators, on top of identity and access management, integration and API management, with a FHIR repository on PostgreSQL. It connects to systems of record such as EMR/EHR, laboratory, radiology, pharmacy and billing systems. Development tools include the FHIR package generator, FHIR API template generator, CDS template generator and Healthcare Copilot.</desc>
 <defs>
 <linearGradient id="gDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a414c"/><stop offset="1" stop-color="#151a21"/></linearGradient>

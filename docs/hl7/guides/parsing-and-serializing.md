@@ -4,7 +4,7 @@ title: "Parsing and Serializing HL7 Messages"
 
 # Parsing and Serializing HL7 Messages
 
-This guide explains how to parse and serialize HL7 messages using the WSO2 Open Healthcare. The WSO2 Open Healthcare provides a set of built-in capabilities to parse and serialize HL7 messages using a user-friendly graphical tooling. The tooling allows you to parse HL7 messages and extract message fields using visual data mapping features.
+This guide explains how to parse and serialize HL7 messages using the Choreo Open Healthcare Accelerator. The Choreo Open Healthcare Accelerator provides a set of built-in capabilities to parse and serialize HL7 messages using a user-friendly graphical tooling. The tooling allows you to parse HL7 messages and extract message fields using visual data mapping features.
 
 ### Ballerina
 
