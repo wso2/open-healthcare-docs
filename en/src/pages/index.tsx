@@ -47,6 +47,11 @@ type Step = {
 };
 
 /** The detail shown in the step panel: text and points on the left, media on the right. */
+/* A "#" link that appears on hover, so every section can be linked to directly. */
+function SectionLink({ id, title }: { id: string; title: string }): ReactNode {
+  return <a className="hash-link" href={`#${id}`} aria-label={`Direct link to ${title}`} title={`Direct link to ${title}`}>&#8203;</a>;
+}
+
 function StepContent({ step }: { step: Step }): ReactNode {
   return (
     <div className={styles.stepContent}>
@@ -83,7 +88,7 @@ function StepContent({ step }: { step: Step }): ReactNode {
 function Hero(): ReactNode {
   const img = useBaseUrl('/assets/img/architecture/agentic-healthcare-fabric.svg');
   return (
-    <header className={styles.hero}>
+    <header id="top" className={styles.hero}>
       <div className="container">
         <p className={styles.heroEyebrow}>Choreo Open Healthcare Accelerator</p>
         <Heading as="h1" className={styles.heroTitle}>
@@ -95,11 +100,13 @@ function Hero(): ReactNode {
           Give every healthcare agent an identity, scoped access and end-to-end tracing,
           while making your systems interoperable across any healthcare standard.
         </p>
-        <figure className={`${styles.archFigure} ${styles.heroFigure}`}>
-          <a href={img} target="_blank" rel="noopener noreferrer" title="Open the full-size diagram">
-            <img src={img} alt="The Agentic Healthcare Fabric on Choreo: consumer apps and AI gateways in front of agent management, identity, governance, FHIR APIs and MCP, integrations and workflows over your systems of record" />
-          </a>
-        </figure>
+        <div className={styles.heroStage}>
+          <figure className={`${styles.archFigure} ${styles.heroFigure}`}>
+            <a href={img} target="_blank" rel="noopener noreferrer" title="Open the full-size diagram">
+              <img src={img} alt="The Agentic Healthcare Fabric on Choreo: consumer apps and AI gateways in front of agent management, identity, governance, FHIR APIs and MCP, integrations and workflows over your systems of record" />
+            </a>
+          </figure>
+        </div>
         <Link
           href="https://choreolabs.com/library/whitepapers/agentic-healthcare-enterprise-why-interoperability-was-just-beginning/"
           className={styles.heroLink}>
@@ -126,38 +133,57 @@ function Media({ src, alt }: { src: string; alt: string }): ReactNode {
   );
 }
 
-const MCP_TOOLS: [string, string][] = [
-  ['search', 'Run a FHIR search on a resource type'],
-  ['read', 'Read a resource, or run $everything'],
-  ['create', 'Create a resource'],
-  ['update', 'Replace an existing resource'],
-  ['delete', 'Delete a resource'],
-  ['get_capabilities', 'Supported search parameters and operations'],
-];
-
-function McpVisual(): ReactNode {
+function GatewayVisual(): ReactNode {
+  const [showConfig, setShowConfig] = useState(false);
+  const [paused, setPaused] = useState(false);
+  const shot = useBaseUrl('/assets/img/home/ai-gateway-rate-limits.png');
+  // Alternate between the gateway flow and its configuration in Agent Manager.
+  // A click (or Enter/Space) flips it too, and restarts the timer.
+  useEffect(() => {
+    if (paused) return undefined;
+    const id = window.setTimeout(() => setShowConfig((v) => !v), 5000);
+    return () => window.clearTimeout(id);
+  }, [paused, showConfig]);
+  const flip = () => setShowConfig((v) => !v);
   return (
-    <figure className={styles.media}>
-      <div className={styles.mcpPanel}>
-        <div className={styles.mcpHead}>
-          <span className={styles.mcpDot} aria-hidden="true" />
-          <strong>FHIR MCP Server</strong>
-          <code>/mcp</code>
+    <div
+      className={styles.flip}
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}>
+      <div
+        className={`${styles.flipCard} ${showConfig ? styles.flipped : ''}`}
+        role="button"
+        tabIndex={0}
+        aria-label={showConfig ? 'Show the AI gateway flow' : 'Show the AI gateway configuration in Agent Manager'}
+        onClick={flip}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            flip();
+          }
+        }}>
+        <div className={styles.flipFace} aria-hidden={showConfig}>
+          <GatewayFlow />
         </div>
-        <ul className={styles.mcpTools}>
-          {MCP_TOOLS.map(([name, text]) => (
-            <li key={name}>
-              <code>{name}</code>
-              <span>{text}</span>
-            </li>
-          ))}
-        </ul>
+        <div className={`${styles.flipFace} ${styles.flipBack}`} aria-hidden={!showConfig}>
+          <figure className={styles.media}>
+            <div className={styles.mediaFrame}>
+              <img
+                src={shot}
+                alt="AI gateway rate limiting for the AnthropicHealthcare LLM provider in Agent Manager, with request count and token count quotas enabled"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+        </div>
       </div>
-    </figure>
+    </div>
   );
 }
 
-function GatewayVisual(): ReactNode {
+function GatewayFlow(): ReactNode {
   return (
     <figure className={styles.media}>
       <div className={styles.gw}>
@@ -192,8 +218,8 @@ function GovernVisual(): ReactNode {
   return (
     <div className={styles.stack}>
       <Media
-        src="/assets/img/home/agent-tracing.png"
-        alt="Choreo Agent Manager trace of the prior authorization agent, showing each model call and FHIR tool call, with the read of ServiceRequest sr-1001 selected"
+        src="/assets/img/home/agent-manager.gif"
+        alt="Agent Manager walkthrough: the registered prior authorization agents, a coverage criteria agent's traces with its agent, model and tool spans, an evaluation monitor scoring its runs, and the guardrail catalog on an AI gateway LLM provider with PII masking selected"
       />
     </div>
   );
@@ -225,7 +251,7 @@ const steps: Step[] = [
     visual: () => (
       <Media
         src="/assets/img/home/emr-connect.gif"
-        alt="Running a unified patient access integration that calls Epic and Cerner in Choreo Integrator"
+        alt="Running the unified patient access integration, then sending a patient search that fans out to Epic and Cerner and returns the combined matches"
       />
     ),
   },
@@ -275,8 +301,8 @@ const steps: Step[] = [
     ],
     visual: () => (
       <Media
-        src="/assets/img/home/fhir-api.png"
-        alt="A FHIR R4 Patient API service with read, search and create resources"
+        src="/assets/img/home/secure-fhir-apis.svg"
+        alt="Architecture: patient apps, clinician apps, payers and app developers call the Choreo API Platform, where the API gateway validates SMART on FHIR tokens and enforces consent, rate limits and audit logging, backed by identity and access, consent management, audit and analytics, and a developer portal. Authorized requests reach FHIR R4 APIs and FHIR facades built on the Choreo Integration Platform, which connect to EHRs, FHIR servers, claims, HL7 v2 feeds and databases."
       />
     ),
   },
@@ -296,7 +322,12 @@ const steps: Step[] = [
       { label: 'FHIR MCP Server', to: '/docs/fhir/guides/fhir-mcp-server' },
       { label: 'Connect an MCP client', to: '/docs/fhir/guides/fhir-mcp-server#connect-an-mcp-client' },
     ],
-    visual: () => <McpVisual />,
+    visual: () => (
+      <Media
+        src="/assets/img/home/fhir-mcp-epic.gif"
+        alt="An AI assistant asks for a patient's recorded immunizations through the FHIR MCP Server, the patient signs in to Epic MyChart and approves access, and the assistant returns the immunization records"
+      />
+    ),
   },
   {
     id: 'gateway',
@@ -332,8 +363,8 @@ const steps: Step[] = [
     ],
     visual: () => (
       <Media
-        src="/assets/img/home/durable-agent.png"
-        alt="Durable prior authorization agent in Choreo Integrator with FHIR activities, a documentation request task and a payer decision event"
+        src="/assets/img/home/agent-dev.gif"
+        alt="Building a prior authorization agent in WSO2 Integrator: the AI agent service, the agent node in the chat flow, its role and instructions, and the agent code with the model, FHIR MCP tools and a clinician review tool"
       />
     ),
   },
@@ -348,7 +379,7 @@ const steps: Step[] = [
       'Agent management to register, version and run agents across the enterprise',
       'Tracing for every reasoning step, model call and tool call, with latency and token use',
       'Evaluation monitors that score each run, so you know an agent keeps doing the right thing',
-      'Agent identity and SMART on FHIR scopes on every request',
+      'Agent identity and SMART on FHIR access control on every request',
     ],
     links: [
       { label: 'Agent tracing', to: '/docs/ai-agents/govern-agents#step-3-run-the-agent-and-view-its-traces' },
@@ -399,7 +430,7 @@ function Overview(): ReactNode {
       <div className="container">
         <div className={styles.overviewHead}>
           <p className={styles.eyebrow}>How you start</p>
-          <Heading as="h2" className={styles.sectionTitle}>Interoperability first, then agents you can trust</Heading>
+          <Heading as="h2" className={styles.sectionTitle}>Interoperability first, then agents you can trust<SectionLink id="how" title="Interoperability first, then agents you can trust" /></Heading>
           <p className={styles.sectionLead}>
             An agent is only as safe as the data and the access it is given. Build a clean,
             standards-based data layer first, then put agents on top of it that work through
@@ -463,7 +494,7 @@ function ReferenceAgent(): ReactNode {
       <div className="container">
         <div className={styles.overviewHead}>
           <p className={styles.refEyebrow}>Build an agent harness</p>
-          <Heading as="h2" className={styles.refTitle}>Agentic prior authorization, built on Choreo Platform</Heading>
+          <Heading as="h2" className={styles.refTitle}>Agentic prior authorization, built on Choreo Platform<SectionLink id="reference-agent" title="Agentic prior authorization, built on Choreo Platform" /></Heading>
           <p className={styles.refLead}>
             Build an agent harness on the platform for any healthcare workflow. This one automates prior authorization:
             specialist agents read each request, check it against the payer&apos;s policy and draft a cited decision for
@@ -604,7 +635,7 @@ function Segments(): ReactNode {
       <div className="container">
         <div className={styles.overviewHead}>
           <p className={styles.eyebrow}>Solutions</p>
-          <Heading as="h2" className={styles.sectionTitle}>Built for your organization</Heading>
+          <Heading as="h2" className={styles.sectionTitle}>Built for your organization<SectionLink id="solutions" title="Built for your organization" /></Heading>
           <p className={styles.sectionLead}>
             Interoperability for your data, and trusted AI governance for your agents.
           </p>
@@ -717,7 +748,7 @@ function OpenSource(): ReactNode {
       <div className="container">
         <div className={styles.overviewHead}>
           <p className={styles.eyebrow}>Open source foundation</p>
-          <Heading as="h2" className={styles.sectionTitle}>Open-source building blocks, ready to run</Heading>
+          <Heading as="h2" className={styles.sectionTitle}>Open-source building blocks, ready to run<SectionLink id="open-source" title="Open-source building blocks, ready to run" /></Heading>
           <p className={styles.sectionLead}>
             Apache 2.0 licensed components you can run today and own outright: a FHIR Server, a FHIR MCP Server,
             a FHIR Terminology Server and a catalog of prebuilt services.
@@ -921,7 +952,7 @@ function Hie(): ReactNode {
       <div className="container">
         <div className={styles.overviewHead}>
           <p className={styles.eyebrow}>Health information exchange</p>
-          <Heading as="h2" className={styles.sectionTitle}>Build a health information exchange on open standards</Heading>
+          <Heading as="h2" className={styles.sectionTitle}>Build a health information exchange on open standards<SectionLink id="hie" title="Build a health information exchange on open standards" /></Heading>
           <p className={styles.sectionLead}>
             The OpenHIE reference implementation puts an interoperability layer between the systems that create
             care data and the shared registries and records the whole exchange relies on.
@@ -1001,11 +1032,11 @@ function Hie(): ReactNode {
 function Architecture(): ReactNode {
   const img = useBaseUrl('/assets/img/architecture/healthcare-reference-architecture.svg');
   return (
-    <section className={styles.architecture}>
+    <section id="architecture" className={styles.architecture}>
       <div className="container">
         <div className={styles.overviewHead}>
           <p className={styles.eyebrow}>Interoperability architecture</p>
-          <Heading as="h2" className={styles.sectionTitle}>The interoperability layer underneath</Heading>
+          <Heading as="h2" className={styles.sectionTitle}>The interoperability layer underneath<SectionLink id="architecture" title="The interoperability layer underneath" /></Heading>
           <p className={styles.sectionLead}>
             Consumers, a core healthcare platform and your systems of record, connected
             through one secure, standards-based layer.
@@ -1032,7 +1063,7 @@ const facts = [
 
 function Facts(): ReactNode {
   return (
-    <section className={styles.facts}>
+    <section id="highlights" className={styles.facts}>
       <div className={`container ${styles.factsGrid}`}>
         {facts.map((f) => (
           <div key={f.title}>
@@ -1047,9 +1078,9 @@ function Facts(): ReactNode {
 
 function FinalCta(): ReactNode {
   return (
-    <section className={styles.cta}>
+    <section id="get-started" className={styles.cta}>
       <div className="container">
-        <Heading as="h2" className={styles.ctaTitle}>Start building</Heading>
+        <Heading as="h2" className={styles.ctaTitle}>Start building<SectionLink id="get-started" title="Start building" /></Heading>
         <p className={styles.ctaText}>
           Guides, samples and API references for every capability on this page.
         </p>
@@ -1071,6 +1102,18 @@ function FinalCta(): ReactNode {
 /* ------------------------------------------------------------------ */
 export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
+
+  // Section links (#architecture, #hie, ...) opened from elsewhere: the browser tries to
+  // jump before the page has rendered, so scroll once it has. Step anchors are handled
+  // by the overview, which also opens the matching step.
+  const { hash } = useLocation();
+  useEffect(() => {
+    const id = decodeURIComponent(hash.slice(1));
+    if (!id || steps.some((st) => st.id === id)) return undefined;
+    const t = window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ block: 'start' }), 60);
+    return () => window.clearTimeout(t);
+  }, [hash]);
+
   return (
     <Layout title="Trusted AI governance for healthcare" description={siteConfig.tagline}>
       {/* Marks the page so docs-only navbar items can be hidden here (see custom.css). */}
@@ -1080,12 +1123,11 @@ export default function Home(): ReactNode {
       <Hero />
       <main>
         <Overview />
-        <ReferenceAgent />
-        <Segments />
-        <OpenSource />
-        <Hie />
-
         <Architecture />
+        <OpenSource />
+        <ReferenceAgent />
+        <Hie />
+        <Segments />
         <Facts />
         <FinalCta />
       </main>

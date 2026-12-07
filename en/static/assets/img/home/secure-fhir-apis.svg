@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1028" width="1100" height="1028" role="img" aria-label="Choreo API Platform fronting FHIR APIs built on the Choreo Integration Platform">
+<defs><filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0B1633" flood-opacity="0.10"/></filter><filter id="shb" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0B1633" flood-opacity="0.22"/></filter><linearGradient id="brand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C2A4D"/><stop offset="1" stop-color="#0B1633"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3D68FF"/><stop offset="1" stop-color="#1F4FFF"/></linearGradient></defs>
+<rect width="1100" height="1028" fill="#FFFFFF"/>
+<rect x="30" y="28" width="248" height="76" rx="16" fill="#FFFFFF" stroke="rgba(11,22,51,.10)" filter="url(#sh)"/>
+<circle cx="70" cy="66.0" r="21" fill="#EEF2FF"/>
+<g transform="translate(57.0 53.0) scale(1.0833333333333333)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></g>
+<text x="104" y="73.0" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" >Patient apps</text>
+<line x1="154.0" y1="110" x2="154.0" y2="194" stroke="#7D93D9" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M148.0 192 L154.0 202 L160.0 192 Z" fill="#7D93D9"/>
+<rect x="294" y="28" width="248" height="76" rx="16" fill="#FFFFFF" stroke="rgba(11,22,51,.10)" filter="url(#sh)"/>
+<circle cx="334" cy="66.0" r="21" fill="#EEF2FF"/>
+<g transform="translate(321.0 53.0) scale(1.0833333333333333)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></g>
+<text x="368" y="73.0" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" >Clinician apps</text>
+<line x1="418.0" y1="110" x2="418.0" y2="194" stroke="#7D93D9" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M412.0 192 L418.0 202 L424.0 192 Z" fill="#7D93D9"/>
+<rect x="558" y="28" width="248" height="76" rx="16" fill="#FFFFFF" stroke="rgba(11,22,51,.10)" filter="url(#sh)"/>
+<circle cx="598" cy="66.0" r="21" fill="#EEF2FF"/>
+<g transform="translate(585.0 53.0) scale(1.0833333333333333)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V6l8-3 8 3v15M9 21v-5h6v5M8 9h2M14 9h2M8 12.5h2M14 12.5h2"/></g>
+<text x="632" y="73.0" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" >Payers &amp; partners</text>
+<line x1="682.0" y1="110" x2="682.0" y2="194" stroke="#7D93D9" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M676.0 192 L682.0 202 L688.0 192 Z" fill="#7D93D9"/>
+<rect x="822" y="28" width="248" height="76" rx="16" fill="#FFFFFF" stroke="rgba(11,22,51,.10)" filter="url(#sh)"/>
+<circle cx="862" cy="66.0" r="21" fill="#EEF2FF"/>
+<g transform="translate(849.0 53.0) scale(1.0833333333333333)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></g>
+<text x="896" y="73.0" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" >App developers</text>
+<line x1="946.0" y1="110" x2="946.0" y2="194" stroke="#7D93D9" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M940.0 192 L946.0 202 L952.0 192 Z" fill="#7D93D9"/>
+<rect x="30" y="206" width="1040" height="388" rx="28" fill="url(#brand)" filter="url(#shb)"/>
+<text x="62" y="254" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" >Choreo API Platform</text>
+<rect x="60" y="278" width="700" height="170" rx="18" fill="url(#acc)"/>
+<circle cx="100" cy="318" r="21" fill="rgba(255,255,255,.18)"/>
+<g transform="translate(87.0 305.0) scale(1.0833333333333333)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="134" y="326" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" >API Gateway</text>
+<rect x="84" y="354" width="251.8" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="209.88" y="378.48" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >SMART token validation</text>
+<rect x="347.76" y="354" width="191.3" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="443.4" y="378.48" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >OAuth 2.0 scopes</text>
+<rect x="84" y="398" width="221.5" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="194.76" y="422.48" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >Consent enforcement</text>
+<rect x="317.52" y="398" width="161.0" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="398.03999999999996" y="422.48" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >Rate limiting</text>
+<rect x="490.56" y="398" width="161.0" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="571.08" y="422.48" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >Audit logging</text>
+<rect x="780" y="278" width="260" height="170" rx="18" fill="#FFFFFF"/>
+<circle cx="910.0" cy="344" r="27" fill="#EEF2FF"/>
+<g transform="translate(895.0 329.0) scale(1.25)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 13h4M7 16h7"/></g>
+<text x="910.0" y="404" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" >Developer Portal</text>
+<line x1="216.66666666666666" y1="448" x2="216.66666666666666" y2="478" stroke="#9FB2FF" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<rect x="60.0" y="478" width="313.3333333333333" height="80" rx="18" fill="#FFFFFF"/>
+<circle cx="100.0" cy="518.0" r="21" fill="#EEF2FF"/>
+<g transform="translate(87.0 505.0) scale(1.0833333333333333)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16.5 6.5l3 3M14 9l2 2"/></g>
+<text x="132.0" y="525.0" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" >Identity &amp; Access</text>
+<line x1="550.0" y1="448" x2="550.0" y2="478" stroke="#9FB2FF" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<rect x="393.3333333333333" y="478" width="313.3333333333333" height="80" rx="18" fill="#FFFFFF"/>
+<circle cx="433.3333333333333" cy="518.0" r="21" fill="#EEF2FF"/>
+<g transform="translate(420.3333333333333 505.0) scale(1.0833333333333333)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M9.5 14l2 2 4-4"/></g>
+<text x="465.3333333333333" y="525.0" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" >Consent Management</text>
+<line x1="736" y1="448" x2="736" y2="478" stroke="#9FB2FF" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<rect x="726.6666666666666" y="478" width="313.3333333333333" height="80" rx="18" fill="#FFFFFF"/>
+<circle cx="766.6666666666666" cy="518.0" r="21" fill="#EEF2FF"/>
+<g transform="translate(753.6666666666666 505.0) scale(1.0833333333333333)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 11h14M5 16h7"/><circle cx="17" cy="17.5" r="3"/><path d="M19.2 19.7l2 2"/></g>
+<text x="798.6666666666666" y="525.0" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" >Audit &amp; Analytics</text>
+<line x1="550.0" y1="598" x2="550.0" y2="634" stroke="#7D93D9" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M544.0 632 L550.0 642 L556.0 632 Z" fill="#7D93D9"/>
+<rect x="30" y="644" width="1040" height="232" rx="28" fill="#F3F6FE" stroke="rgba(31,79,255,.22)" stroke-width="1.5"/>
+<text x="62" y="692" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" >Choreo Integration Platform</text>
+<rect x="60" y="716" width="640" height="132" rx="18" fill="url(#acc)" filter="url(#sh)"/>
+<text x="84" y="760" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" >FHIR R4 APIs</text>
+<rect x="84" y="786" width="87.1" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="127.56" y="810.12" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >search</text>
+<rect x="181.12" y="786" width="134.7" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="248.48000000000002" y="810.12" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >$everything</text>
+<rect x="325.84000000000003" y="786" width="144.2" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="397.96000000000004" y="810.12" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >bulk $export</text>
+<rect x="480.08000000000004" y="786" width="191.8" height="36" rx="18.0" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.28)"/>
+<text x="576.0" y="810.12" fill="#FFFFFF" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >custom operations</text>
+<rect x="720" y="716" width="320" height="132" rx="18" fill="#FFFFFF" stroke="rgba(11,22,51,.08)" filter="url(#sh)"/>
+<circle cx="880.0" cy="766" r="27" fill="#EEF2FF"/>
+<g transform="translate(865.0 751.0) scale(1.25)" fill="none" stroke="#1F4FFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 4 4v5.5M6 8.5V18h9.5"/></g>
+<text x="880.0" y="822" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" >FHIR facades</text>
+<line x1="126.0" y1="880" x2="126.0" y2="918" stroke="#A9B4CE" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M120.0 916 L126.0 926 L132.0 916 Z" fill="#A9B4CE"/>
+<rect x="30" y="928" width="192" height="58" rx="29" fill="#FFFFFF" stroke="rgba(11,22,51,.14)"/>
+<text x="126.0" y="964" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >EHR / EMR</text>
+<line x1="338.0" y1="880" x2="338.0" y2="918" stroke="#A9B4CE" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M332.0 916 L338.0 926 L344.0 916 Z" fill="#A9B4CE"/>
+<rect x="242" y="928" width="192" height="58" rx="29" fill="#FFFFFF" stroke="rgba(11,22,51,.14)"/>
+<text x="338.0" y="964" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >FHIR Server</text>
+<line x1="550.0" y1="880" x2="550.0" y2="918" stroke="#A9B4CE" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M544.0 916 L550.0 926 L556.0 916 Z" fill="#A9B4CE"/>
+<rect x="454" y="928" width="192" height="58" rx="29" fill="#FFFFFF" stroke="rgba(11,22,51,.14)"/>
+<text x="550.0" y="964" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >Claims</text>
+<line x1="762.0" y1="880" x2="762.0" y2="918" stroke="#A9B4CE" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M756.0 916 L762.0 926 L768.0 916 Z" fill="#A9B4CE"/>
+<rect x="666" y="928" width="192" height="58" rx="29" fill="#FFFFFF" stroke="rgba(11,22,51,.14)"/>
+<text x="762.0" y="964" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >HL7 v2 feeds</text>
+<line x1="974.0" y1="880" x2="974.0" y2="918" stroke="#A9B4CE" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M968.0 916 L974.0 926 L980.0 916 Z" fill="#A9B4CE"/>
+<rect x="878" y="928" width="192" height="58" rx="29" fill="#FFFFFF" stroke="rgba(11,22,51,.14)"/>
+<text x="974.0" y="964" fill="#0B1633" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" >Databases</text>
+<text x="550.0" y="1020" fill="#8A93A8" font-family="Sora, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="3">SYSTEMS OF RECORD</text>
+</svg>

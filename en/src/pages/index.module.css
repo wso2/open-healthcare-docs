@@ -226,12 +226,12 @@
 }
 
 .overview,
-.architecture {
+.segments {
   background: #F4F8FC;
 }
 
 [data-theme='dark'] .overview,
-[data-theme='dark'] .architecture {
+[data-theme='dark'] .segments {
   background: #0F172A;
 }
 
@@ -591,64 +591,47 @@ button.flowLink {
   gap: 0.9rem;
 }
 
-/* ---------- MCP tool catalogue ---------- */
-.mcpPanel {
-  overflow: hidden;
-  border: 1px solid #1E293B;
-  border-radius: 12px;
-  background: #0F172A;
-  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.18);
-  color: #E2E8F0;
+/* ---------- AI gateway flip: flow diagram / Agent Manager config ---------- */
+.flip {
+  display: block;
 }
 
-.mcpHead {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.85rem 1.1rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  font-size: 0.9rem;
-}
-
-.mcpHead code {
-  margin-left: auto;
-  border: 0;
-  background: rgba(255, 255, 255, 0.08);
-  color: #94A3B8;
-  font-size: 0.78rem;
-}
-
-.mcpDot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #22C55E;
-  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
-}
-
-.mcpTools {
-  margin: 0;
-  padding: 0.5rem 0;
-  list-style: none;
-}
-
-.mcpTools li {
+.flipCard {
   display: grid;
-  grid-template-columns: 9.5rem 1fr;
-  gap: 0.75rem;
-  align-items: baseline;
-  margin: 0;
-  padding: 0.45rem 1.1rem;
-  font-size: 0.84rem;
-  color: #CBD5E1;
+  perspective: 1600px;
+  cursor: pointer;
+  border-radius: 12px;
 }
 
-.mcpTools code {
-  border: 0;
-  background: transparent;
-  padding: 0;
-  color: #5CD1FF;
-  font-size: 0.84rem;
+.flipCard:focus-visible {
+  outline: 2px solid #1F4FFF;
+  outline-offset: 4px;
+}
+
+.flipFace {
+  grid-area: 1 / 1;
+  align-self: center;
+  backface-visibility: hidden;
+  transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.flipBack {
+  transform: rotateY(180deg);
+}
+
+.flipped .flipFace {
+  transform: rotateY(-180deg);
+}
+
+.flipped .flipBack {
+  transform: rotateY(0deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flipFace {
+    transition: none;
+  }
 }
 
 /* ---------- AI gateway flow ---------- */
@@ -777,6 +760,11 @@ button.flowLink {
   scroll-margin-top: 4rem;
 }
 
+/* In dark mode the section above shares this gradient's starting color, so mark the edge. */
+[data-theme='dark'] .ref {
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+}
+
 .refEyebrow {
   margin: 0 0 0.6rem;
   font-size: 0.8rem;
@@ -887,11 +875,15 @@ button.flowLink {
 .segments,
 .hie {
   padding: 5rem 0;
-  background: #FFFFFF;
   scroll-margin-top: 4rem;
 }
 
-[data-theme='dark'] .segments,
+.architecture,
+.hie {
+  background: #FFFFFF;
+}
+
+[data-theme='dark'] .architecture,
 [data-theme='dark'] .hie {
   background: #0B1120;
 }
@@ -1523,4 +1515,77 @@ button.flowLink {
     grid-template-columns: 1fr;
   }
 
+}
+
+/* ================================================================
+   HERO FITS THE FIRST SCREEN
+   On desktop the whole hero, diagram included, is one viewport tall.
+   The diagram takes whatever height is left after the text and
+   scales down to fit it, keeping its aspect ratio.
+   ================================================================ */
+@media screen and (min-width: 997px) and (min-height: 600px) {
+  .hero {
+    display: flex;
+    height: calc(100vh - var(--ifm-navbar-height));
+    height: calc(100svh - var(--ifm-navbar-height));
+    padding: 2.25rem 0 1.75rem;
+  }
+
+  .hero :global(.container) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 0;
+  }
+
+  .heroEyebrow {
+    margin-bottom: 0.9rem;
+  }
+
+  .heroTitle {
+    margin-bottom: 0.9rem;
+    font-size: clamp(2.1rem, 5.2vh, 3rem);
+  }
+
+  .heroSubtitle {
+    font-size: clamp(1rem, 2.1vh, 1.15rem);
+    line-height: 1.55;
+  }
+
+  /* Takes the height left under the text; the card sits centred in it. */
+  .heroStage {
+    container-type: size;
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 0;
+    margin: clamp(1.25rem, 3vh, 2.25rem) 0 clamp(0.75rem, 2vh, 1.25rem);
+  }
+
+  .archFigure.heroFigure {
+    --hero-figure-pad: clamp(0.5rem, 1.5vh, 1.25rem);
+    width: fit-content;
+    max-width: 100%;
+    margin: 0;
+    padding: var(--hero-figure-pad);
+  }
+
+  /* Scale the diagram to fit both the width and the height left, keeping its shape. */
+  .archFigure.heroFigure img {
+    width: auto;
+    height: auto;
+    max-width: calc(min(1040px, 100cqw) - 2 * var(--hero-figure-pad));
+    max-height: calc(100cqh - 2 * var(--hero-figure-pad));
+  }
+}
+
+/* Every section is a link target (#how, #architecture, ...); keep its top clear of the sticky navbar. */
+.hero,
+.overview,
+.architecture,
+.facts,
+.cta {
+  scroll-margin-top: 4rem;
 }
