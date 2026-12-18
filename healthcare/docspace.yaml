@@ -1,5 +1,5 @@
 # Doc space manifest of Open Healthcare (schemas/docspace.schema.json in the
-# Platform), from the approved model (.scratch/open-healthcare-model/map.md).
+# Platform).
 schemaVersion: 1
 # Model decision 2: the Platform's placeholder slug, matching the old host
 # healthcare.docs.wso2.com.
@@ -16,7 +16,7 @@ home: solutions
 # Model decision 9: a placeholder team, still to be created.
 owners:
   team: open-healthcare-docs
-repo: hevayo/open-healthcare-docs
+repo: wso2/open-healthcare-docs
 editLinks: true
 issues:
   repo: wso2/open-healthcare-docs
